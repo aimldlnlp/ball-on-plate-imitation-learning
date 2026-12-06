@@ -2,9 +2,7 @@
 
 A screw-actuated robot learns to track a figure-eight with a freely rolling ball by controlling the inclination of a plate. Built in MuJoCo with an analytical teacher, Behavior Cloning, and one DAgger round.
 
-[![Watch the demonstration](media/preview.png)](media/demo.mp4)
-
-**59 seconds · Native 1080p · 30 FPS**
+https://github.com/user-attachments/assets/977c0716-ab3a-455e-9930-8c03517cb8d0
 
 The demonstration shows both screw transmissions, constant- and variable-speed tracking, a physical disturbance and recovery, and the actual failed trial. It includes one uninterrupted successful eight-second cycle. All experimental motion follows recorded simulation states at original speed; the soundtrack is original synthesized music.
 
