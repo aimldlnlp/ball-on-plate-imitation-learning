@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ball-on-plate-imitation-learning"
+version = "0.1.0"
+description = "Actuator-driven figure-eight tracking with analytical control, behavior cloning and DAgger"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "mujoco==3.14.0",
+  "numpy==1.26.3",
+  "scipy==1.12.0",
+  "torch==2.2.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.0.3"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ball_on_plate = ["assets/*.xml", "assets/*.json", "assets/*.pt", "assets/dihedral-mesh/*.obj"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

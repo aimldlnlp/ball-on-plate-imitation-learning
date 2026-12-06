@@ -1,0 +1,98 @@
+<mujoco model="dual-rocker-4-ball">
+  <compiler angle="radian" autolimits="true" />
+  <option timestep="0.002" gravity="0 0 -9.81" cone="elliptic" integrator="implicitfast" iterations="60" tolerance="1e-10" />
+  <visual>
+    <global offwidth="1920" offheight="1080" />
+    <quality shadowsize="2048" offsamples="4" />
+    <headlight ambient=".26 .25 .24" diffuse=".22 .22 .22" />
+  </visual>
+  <asset>
+    <material name="porcelain" rgba=".84 .82 .77 1" specular=".38" shininess=".36" />
+    <material name="graphite" rgba=".14 .16 .18 1" specular=".45" shininess=".38" />
+    <material name="champagne" rgba=".71 .52 .31 1" specular=".88" shininess=".65" />
+    <material name="steel" rgba=".56 .61 .65 1" specular=".78" shininess=".62" />
+    <material name="ball_finish" rgba=".87 .57 .24 1" specular=".99" shininess=".80" />
+  </asset>
+  <worldbody>
+    <geom name="floor" type="plane" material="porcelain" size="0 0 .1" />
+    <light pos="-.7 -.8 1.4" dir=".4 .6 -1" diffuse=".68 .64 .57" directional="true" castshadow="true" />
+    <light pos=".9 .8 1.1" dir="-.6 -.55 -1" diffuse=".48 .53 .60" directional="true" castshadow="false" />
+    <geom name="foundation" type="box" material="porcelain" pos="0 0 .009" size=".186 .156 .009" />
+    <geom name="spine" type="capsule" material="graphite" fromto="0 0 .028 0 0 .138" size=".014" />
+    <geom name="roll_pier" type="capsule" material="graphite" fromto="0 0.137 0.025 0 0.137 0.067" size=".018" />
+    <geom name="pitch_pier" type="capsule" material="graphite" fromto="0.137 0 0.025 0.137 0 0.067" size=".018" />
+    <body name="gimbal" pos="0 0 0.171">
+      <joint name="tray_pitch" axis="0 1 0" range="-.22 .22" damping=".009" />
+      <geom name="gimbal_pin" type="cylinder" material="steel" fromto="0 -.016 -.012 0 .016 -.012" size=".007" mass=".014" contype="0" conaffinity="0" />
+      <body name="tray">
+        <joint name="tray_roll" axis="1 0 0" range="-.22 .22" damping=".009" />
+        <geom name="tray_top" type="box" material="graphite" pos="0 0 -0.004" size="0.15 0.12 0.004" mass="0.18" friction="0.4 0.001 2e-05" condim="6" />
+        <site name="tray_frame" size=".001" rgba="0 0 0 0" />
+        <geom name="roll_upper_eye" type="box" material="steel" pos="0 0.101 -0.01" size=".007 .007 .004" mass=".004" />
+        <site name="roll_tray" pos="0 0.101 -0.015" size=".0048" rgba=".61 .66 .70 1" />
+        <geom name="pitch_upper_eye" type="box" material="steel" pos="0.101 0 -0.01" size=".007 .007 .004" mass=".004" />
+        <site name="pitch_tray" pos="0.101 0 -0.015" size=".0048" rgba=".61 .66 .70 1" />
+      </body>
+    </body>
+    <body name="ball" pos="0.068 -0.03 0.18315">
+      <freejoint name="ball_free" />
+      <geom name="ball_shell" type="sphere" material="ball_finish" size="0.012" mass="0.056" friction="0.4 0.001 2e-05" condim="6" />
+    </body>
+    <geom name="roll_motor_case" type="cylinder" material="porcelain" fromto="0.014 0.07575 0.085 0.035 0.07575 0.085" size=".024" />
+    <body name="roll_rocker" pos="0 0.07575 0.085">
+      <joint name="roll_shaft" axis="1 0 0" range="-1.25663706144 1.25663706144" damping=".017" armature="3.01005e-05" />
+      <geom name="roll_boss" type="cylinder" material="champagne" fromto="-0.012 -0 -0 0.01 0 0" size=".020" mass=".019" />
+      <geom name="roll_tail" type="capsule" material="champagne" fromto="0 0 0 -0.026 -0.012 -0.017" size=".011" mass=".022" />
+      <geom name="roll_tail_tip" type="capsule" material="champagne" fromto="-0.026 -0.012 -0.017 -0.048 -0.023 -0.035" size=".007" mass=".012" />
+      <geom name="roll_lug" type="capsule" material="champagne" fromto="0 0 0 0 0.02525 0" size=".007" mass=".015" />
+      <geom name="roll_index" type="capsule" material="steel" fromto="0.01 0 0 -0.016 -0.012 -0.017" size=".0016" mass=".001" contype="0" conaffinity="0" />
+      <body name="roll_rod" pos="0 0.02525 0">
+        <joint name="roll_rod_0" axis="1 0 0" damping=".0015" />
+        <joint name="roll_rod_1" axis="0 1 0" damping=".0015" />
+        <geom name="roll_link" type="capsule" material="steel" fromto="0 0 0 0 0 0.06599999999999999" size=".0032" mass=".014" />
+        <site name="roll_rod_tip" pos="0 0 0.071" size=".0045" rgba=".61 .66 .70 1" />
+      </body>
+      <site name="roll_drive" pos="0 0.02525 0" size=".0048" rgba=".61 .66 .70 1" />
+    </body>
+    <geom name="pitch_motor_case" type="cylinder" material="porcelain" fromto="0.07575 0.014 0.085 0.07575 0.035 0.085" size=".024" />
+    <body name="pitch_rocker" pos="0.07575 0 0.085">
+      <joint name="pitch_shaft" axis="0 1 0" range="-1.25663706144 1.25663706144" damping=".017" armature="3.01005e-05" />
+      <geom name="pitch_boss" type="cylinder" material="champagne" fromto="-0 -0.012 -0 0 0.01 0" size=".020" mass=".019" />
+      <geom name="pitch_tail" type="capsule" material="champagne" fromto="0 0 0 -0.012 -0.026 -0.017" size=".011" mass=".022" />
+      <geom name="pitch_tail_tip" type="capsule" material="champagne" fromto="-0.012 -0.026 -0.017 -0.023 -0.048 -0.035" size=".007" mass=".012" />
+      <geom name="pitch_lug" type="capsule" material="champagne" fromto="0 0 0 0.02525 0 0" size=".007" mass=".015" />
+      <geom name="pitch_index" type="capsule" material="steel" fromto="0 0.01 0 -0.012 -0.016 -0.017" size=".0016" mass=".001" contype="0" conaffinity="0" />
+      <body name="pitch_rod" pos="0.02525 0 0">
+        <joint name="pitch_rod_0" axis="1 0 0" damping=".0015" />
+        <joint name="pitch_rod_1" axis="0 1 0" damping=".0015" />
+        <geom name="pitch_link" type="capsule" material="steel" fromto="0 0 0 0 0 0.06599999999999999" size=".0032" mass=".014" />
+        <site name="pitch_rod_tip" pos="0 0 0.071" size=".0045" rgba=".61 .66 .70 1" />
+      </body>
+      <site name="pitch_drive" pos="0.02525 0 0" size=".0048" rgba=".61 .66 .70 1" />
+    </body>
+    <body name="roll_screw_rotor" pos="0.055 0.146 0.076">
+      <inertial pos="0 0 0" mass=".012" diaginertia="3e-06 3e-06 4.8e-07" />
+      <joint name="roll_screw" type="hinge" axis="0 0 1" range="-36.72374463292226 36.72374463292226" frictionloss="2e-05" />
+      <geom name="roll_rotor_envelope" type="cylinder" pos="0 0 -.035" size=".014 .002" mass="0" />
+    </body>
+    <geom name="roll_fixed_guide_-1" type="capsule" fromto="0.044 0.146 0.057999999999999996 0.044 0.146 0.127" size=".00245" mass="0" />
+    <geom name="roll_fixed_guide_1" type="capsule" fromto="0.066 0.146 0.057999999999999996 0.066 0.146 0.127" size=".00245" mass="0" />
+    <body name="pitch_screw_rotor" pos="0.146 0.055 0.076">
+      <inertial pos="0 0 0" mass=".012" diaginertia="3e-06 3e-06 4.8e-07" />
+      <joint name="pitch_screw" type="hinge" axis="0 0 1" range="-36.72374463292226 36.72374463292226" frictionloss="2e-05" />
+      <geom name="pitch_rotor_envelope" type="cylinder" pos="0 0 -.035" size=".014 .002" mass="0" />
+    </body>
+    <geom name="pitch_fixed_guide_-1" type="capsule" fromto="0.146 0.044 0.057999999999999996 0.146 0.044 0.127" size=".00245" mass="0" />
+    <geom name="pitch_fixed_guide_1" type="capsule" fromto="0.146 0.066 0.057999999999999996 0.146 0.066 0.127" size=".00245" mass="0" />
+  </worldbody>
+  <equality>
+    <connect name="roll_closure" site1="roll_rod_tip" site2="roll_tray" solref=".004 1" solimp=".98 .999 .0005" />
+    <connect name="pitch_closure" site1="pitch_rod_tip" site2="pitch_tray" solref=".004 1" solimp=".98 .999 .0005" />
+    <joint name="roll_screw_crank" joint1="roll_screw" joint2="roll_shaft" polycoef="0.0 39.66260725157114 0.0 -6.610434541928523 0.0" solref="0.005 1" solimp=".98 .999 .0005" />
+    <joint name="pitch_screw_crank" joint1="pitch_screw" joint2="pitch_shaft" polycoef="0.0 39.66260725157114 0.0 -6.610434541928523 0.0" solref="0.005 1" solimp=".98 .999 .0005" />
+  </equality>
+  <actuator>
+    <position name="roll_motor" joint="roll_screw" kp="0.002161306691556975" kv="2.224874535426298e-05" ctrlrange="-36.72374463292226 36.72374463292226" forcerange="-0.017648864976527005 0.017648864976527005" />
+    <position name="pitch_motor" joint="pitch_screw" kp="0.002161306691556975" kv="2.224874535426298e-05" ctrlrange="-36.72374463292226 36.72374463292226" forcerange="-0.017648864976527005 0.017648864976527005" />
+  </actuator>
+</mujoco>

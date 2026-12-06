@@ -1,0 +1,20 @@
+{
+  "traces": 240,
+  "all_trace_hashes_match": true,
+  "policy_action_max_absolute_difference": 3.5762786865234375e-07,
+  "policy_episodes_verified": 120,
+  "independently_rescored": [
+    "disturbance-62500 behavior-cloning",
+    "disturbance-62500 teacher",
+    "fast-62200 behavior-cloning",
+    "fast-62200 teacher",
+    "highest-62301 behavior-cloning",
+    "highest-62301 teacher",
+    "moderate-62100 behavior-cloning",
+    "moderate-62100 teacher",
+    "slow-62000 behavior-cloning",
+    "slow-62000 teacher",
+    "variable-62400 behavior-cloning",
+    "variable-62400 teacher"
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "scope": "Standalone figure-eight package export; original model, checkpoint, cases, controller and scorer retained.",
+  "unchanged_definitions": [
+    {
+      "module": "continuous.py",
+      "definition": "path",
+      "ast_sha256": "5466c8b4ad4bc4ff2fe1acbec11438047664ef3c32fa0fef381da0f546f81fe2"
+    },
+    {
+      "module": "continuous.py",
+      "definition": "tangent",
+      "ast_sha256": "c2dcd2486583465194ac35a5a4b840c6a224b5680a928068fd02c2414bc99212"
+    },
+    {
+      "module": "continuous.py",
+      "definition": "reference",
+      "ast_sha256": "86b58c7683b988c5d229992730dd3437a503796c0597455714d4b366aa6e3479"
+    },
+    {
+      "module": "continuous.py",
+      "definition": "gate_hits",
+      "ast_sha256": "adaf6a4c50e1f2373fd73a7b00201a10093811e388a1e3b3ced528f49e97f282"
+    },
+    {
+      "module": "continuous.py",
+      "definition": "first_window",
+      "ast_sha256": "c312194db66ecf5d73b9f5ae0ffdcba75ba89132cf6488870bdf3cf804bb8a46"
+    },
+    {
+      "module": "continuous.py",
+      "definition": "branch_metrics",
+      "ast_sha256": "2d7ffda633502c638ca2f2211a648a9422a0ed5ea859f7ec90235e61b8755a2a"
+    },
+    {
+      "module": "continuous.py",
+      "definition": "cases",
+      "ast_sha256": "e4eac5e4fbc560751b9f70256d2382b85f5e1957e7b8050229c736bbf4b702e9"
+    },
+    {
+      "module": "continuous.py",
+      "definition": "rollout",
+      "ast_sha256": "4dba1f8adee3b867bfeac2e0be4dbde9c071a39e7dd827ebf45d2d48002e7e97"
+    },
+    {
+      "module": "continuous.py",
+      "definition": "score_trace",
+      "ast_sha256": "bc1ec6faa7046a7cd8874eff45b6aa3da4a7c528017db3aeb1067fe9556914c9"
+    },
+    {
+      "module": "runtime.py",
+      "definition": "tray_coordinates",
+      "ast_sha256": "f6f85a42fcea04136276cbda828fdb2763d641455059fad8e6dfbe292d7dc79a"
+    },
+    {
+      "module": "runtime.py",
+      "definition": "orientation",
+      "ast_sha256": "1fd9e163b862d157bc245aa21138efe514e428c8bf6c41541d783f151f59b46d"
+    },
+    {
+      "module": "runtime.py",
+      "definition": "RateLimiter",
+      "ast_sha256": "e71fefa76f08fb068bb291b2ca46e00e45d918ad3d21a629b8e37a2b5384ca1b"
+    },
+    {
+      "module": "runtime.py",
+      "definition": "contact_state",
+      "ast_sha256": "c6c05b76fc67d37dc5ea45bf7039101acb6431e900f0b85a1ac71a60401c766e"
+    },
+    {
+      "module": "runtime.py",
+      "definition": "geometry",
+      "ast_sha256": "3436ad3d1eb76b80ac2e6c0086e6b791c6a3c2ed5f5019021f43a8b66f075f0f"
+    },
+    {
+      "module": "runtime.py",
+      "definition": "inverse",
+      "ast_sha256": "65f83228b5f682e86abe0d7200f0850379a4379af8d622ac58e1ef0990bcfaf2"
+    },
+    {
+      "module": "runtime.py",
+      "definition": "Dwell",
+      "ast_sha256": "51d0e6b64ec979e995b0a5417c2f5246ffee98a24fa4b1f06cc52a1e1ad0aa0d"
+    },
+    {
+      "module": "runtime.py",
+      "definition": "control",
+      "ast_sha256": "bae5b2a32f025d73c758dcf389fe289d76464afd3346c8327f968bbcb8d7d2b5"
+    },
+    {
+      "module": "runtime.py",
+      "definition": "reset_case",
+      "ast_sha256": "764b8d5fa7e4f312702ff03c0ad387d76d215e0ee9fc0c806838da7da540b43a"
+    },
+    {
+      "module": "runtime.py",
+      "definition": "screw_lift",
+      "ast_sha256": "9b712d88490d34206fa793c6dfaeac3e663a22b31dcbb6fa6ced29f403e63e87"
+    },
+    {
+      "module": "policy.py",
+      "definition": "Feedforward",
+      "ast_sha256": "4701a82b2514ad8b464cf8c2dd6e354366ebcbbee116fea8d57c0671d4392b25"
+    },
+    {
+      "module": "policy.py",
+      "definition": "Network",
+      "ast_sha256": "f4bf5167699853eedeffaf7cd27e71b8c76e4aacc5fb8ba5d5e3f4350c2bf497"
+    },
+    {
+      "module": "policy.py",
+      "definition": "Learned",
+      "ast_sha256": "10e98717e1f3e7761d90a6b5b01aed5c446826f98c727c792f4ee30bcb7db760"
+    },
+    {
+      "module": "policy.py",
+      "definition": "cases",
+      "ast_sha256": "daf31548629cd0ac242af459db3e07ffeb043f708b159963ba376b4086721cca"
+    },
+    {
+      "module": "policy.py",
+      "definition": "features",
+      "ast_sha256": "82e4a2566ab908ee28ac1c56d8aa9ec6e783733cf60f72e2c68f8b06d5d91f58"
+    },
+    {
+      "module": "train_bc.py",
+      "definition": "run",
+      "ast_sha256": "4f48445ed2599945357abdf1fe79e4bc10f0abbd64b14dc475ca6060698a1ffc"
+    },
+    {
+      "module": "train_dagger.py",
+      "definition": "main",
+      "ast_sha256": "c7d3792150a2c9681ff02494b8aa28e90972c16008ee0b0895e989fe47edbc26"
+    }
+  ],
+  "rollout_parity": [
+    {
+      "case": "highest-62300",
+      "controller": "teacher",
+      "classification": "success",
+      "bitwise_equal": true
+    },
+    {
+      "case": "highest-62300",
+      "controller": "behavior-cloning",
+      "classification": "success",
+      "bitwise_equal": true
+    },
+    {
+      "case": "highest-62301",
+      "controller": "teacher",
+      "classification": "success",
+      "bitwise_equal": true
+    },
+    {
+      "case": "highest-62301",
+      "controller": "behavior-cloning",
+      "classification": "failure",
+      "bitwise_equal": true
+    }
+  ],
+  "tests_passed": 13,
+  "asset_files_verified": 71,
+  "wheel_install_smoke": {
+    "outside_checkout": true,
+    "parent_package_imported": false,
+    "case": "highest-62301",
+    "outcome": "failure"
+  },
+  "limitations": [
+    "Not a new benchmark or retraining run.",
+    "Full raw benchmark traces remain outside Git; three selected raw traces are included.",
+    "Cross-platform bitwise equality is not claimed."
+  ]
+}

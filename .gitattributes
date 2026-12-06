@@ -1,0 +1,15 @@
+* text=auto
+*.py text eol=lf
+*.toml text eol=lf
+*.json text eol=lf
+*.xml text eol=lf
+*.obj text eol=lf
+*.md text eol=lf
+*.pt binary
+*.npz binary
+*.mp4 binary
+*.png binary
+# Frozen experiment bytes retain their original line endings for SHA-256 checks.
+/src/ball_on_plate/assets/** -text whitespace=trailing-space,space-before-tab,cr-at-eol
+/results/** -text whitespace=trailing-space,space-before-tab,cr-at-eol
+/src/ball_on_plate/assets/dihedral-mesh/** linguist-generated=true

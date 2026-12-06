@@ -1,0 +1,2562 @@
+[
+  {
+    "id": "slow-62000",
+    "seed": 62000,
+    "scenario": "slow",
+    "duration_s": 24.0,
+    "start_phase_rad": 0.0,
+    "direction": 1,
+    "start_xy_m": [
+      -0.0011017823707992645,
+      -0.0040879875067068305
+    ],
+    "goal_xy_m": [
+      0.0,
+      0.0
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "slow-62001",
+    "seed": 62001,
+    "scenario": "slow",
+    "duration_s": 24.0,
+    "start_phase_rad": 0.0,
+    "direction": -1,
+    "start_xy_m": [
+      -0.0032890413214985495,
+      0.004044440182654155
+    ],
+    "goal_xy_m": [
+      0.0,
+      0.0
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "slow-62002",
+    "seed": 62002,
+    "scenario": "slow",
+    "duration_s": 24.0,
+    "start_phase_rad": 1.2566370614359172,
+    "direction": 1,
+    "start_xy_m": [
+      0.07445457362445397,
+      0.027750416010240177
+    ],
+    "goal_xy_m": [
+      0.0713292387221365,
+      0.026450336353161297
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "slow-62003",
+    "seed": 62003,
+    "scenario": "slow",
+    "duration_s": 24.0,
+    "start_phase_rad": 1.2566370614359172,
+    "direction": -1,
+    "start_xy_m": [
+      0.07527233031943711,
+      0.02420342252237776
+    ],
+    "goal_xy_m": [
+      0.0713292387221365,
+      0.026450336353161297
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "slow-62004",
+    "seed": 62004,
+    "scenario": "slow",
+    "duration_s": 24.0,
+    "start_phase_rad": 2.5132741228718345,
+    "direction": 1,
+    "start_xy_m": [
+      0.048356320865502206,
+      -0.04554598236665639
+    ],
+    "goal_xy_m": [
+      0.04408389392193549,
+      -0.042797543233281915
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "slow-62005",
+    "seed": 62005,
+    "scenario": "slow",
+    "duration_s": 24.0,
+    "start_phase_rad": 2.5132741228718345,
+    "direction": -1,
+    "start_xy_m": [
+      0.04004074891230284,
+      -0.04542277247214728
+    ],
+    "goal_xy_m": [
+      0.04408389392193549,
+      -0.042797543233281915
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "slow-62006",
+    "seed": 62006,
+    "scenario": "slow",
+    "duration_s": 24.0,
+    "start_phase_rad": 3.7699111843077517,
+    "direction": 1,
+    "start_xy_m": [
+      -0.04166803124863208,
+      0.047039199077100156
+    ],
+    "goal_xy_m": [
+      -0.04408389392193548,
+      0.04279754323328191
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "slow-62007",
+    "seed": 62007,
+    "scenario": "slow",
+    "duration_s": 24.0,
+    "start_phase_rad": 3.7699111843077517,
+    "direction": -1,
+    "start_xy_m": [
+      -0.041583183593508065,
+      0.044148633739924295
+    ],
+    "goal_xy_m": [
+      -0.04408389392193548,
+      0.04279754323328191
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "slow-62008",
+    "seed": 62008,
+    "scenario": "slow",
+    "duration_s": 24.0,
+    "start_phase_rad": 5.026548245743669,
+    "direction": 1,
+    "start_xy_m": [
+      -0.07068173739130275,
+      -0.025004297744626102
+    ],
+    "goal_xy_m": [
+      -0.07132923872213652,
+      -0.026450336353161276
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "slow-62009",
+    "seed": 62009,
+    "scenario": "slow",
+    "duration_s": 24.0,
+    "start_phase_rad": 5.026548245743669,
+    "direction": -1,
+    "start_xy_m": [
+      -0.07292940965699497,
+      -0.029229077797446105
+    ],
+    "goal_xy_m": [
+      -0.07132923872213652,
+      -0.026450336353161276
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "slow-62010",
+    "seed": 62010,
+    "scenario": "slow",
+    "duration_s": 24.0,
+    "start_phase_rad": 0.0,
+    "direction": 1,
+    "start_xy_m": [
+      0.0033471660226485596,
+      0.004299961189112247
+    ],
+    "goal_xy_m": [
+      0.0,
+      0.0
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "slow-62011",
+    "seed": 62011,
+    "scenario": "slow",
+    "duration_s": 24.0,
+    "start_phase_rad": 0.0,
+    "direction": -1,
+    "start_xy_m": [
+      -0.0026231666922080623,
+      0.0005473776120805095
+    ],
+    "goal_xy_m": [
+      0.0,
+      0.0
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "slow-62012",
+    "seed": 62012,
+    "scenario": "slow",
+    "duration_s": 24.0,
+    "start_phase_rad": 1.2566370614359172,
+    "direction": 1,
+    "start_xy_m": [
+      0.06774104039439888,
+      0.025497409485525348
+    ],
+    "goal_xy_m": [
+      0.0713292387221365,
+      0.026450336353161297
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "slow-62013",
+    "seed": 62013,
+    "scenario": "slow",
+    "duration_s": 24.0,
+    "start_phase_rad": 1.2566370614359172,
+    "direction": -1,
+    "start_xy_m": [
+      0.07274881493232338,
+      0.02184843538242255
+    ],
+    "goal_xy_m": [
+      0.0713292387221365,
+      0.026450336353161297
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "slow-62014",
+    "seed": 62014,
+    "scenario": "slow",
+    "duration_s": 24.0,
+    "start_phase_rad": 2.5132741228718345,
+    "direction": 1,
+    "start_xy_m": [
+      0.046534948129031285,
+      -0.04455938947070532
+    ],
+    "goal_xy_m": [
+      0.04408389392193549,
+      -0.042797543233281915
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "slow-62015",
+    "seed": 62015,
+    "scenario": "slow",
+    "duration_s": 24.0,
+    "start_phase_rad": 2.5132741228718345,
+    "direction": -1,
+    "start_xy_m": [
+      0.04881857381284541,
+      -0.03898950223757945
+    ],
+    "goal_xy_m": [
+      0.04408389392193549,
+      -0.042797543233281915
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "slow-62016",
+    "seed": 62016,
+    "scenario": "slow",
+    "duration_s": 24.0,
+    "start_phase_rad": 3.7699111843077517,
+    "direction": 1,
+    "start_xy_m": [
+      -0.042543200476748554,
+      0.03832218272028957
+    ],
+    "goal_xy_m": [
+      -0.04408389392193548,
+      0.04279754323328191
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "slow-62017",
+    "seed": 62017,
+    "scenario": "slow",
+    "duration_s": 24.0,
+    "start_phase_rad": 3.7699111843077517,
+    "direction": -1,
+    "start_xy_m": [
+      -0.0460794763402913,
+      0.045558792974604266
+    ],
+    "goal_xy_m": [
+      -0.04408389392193548,
+      0.04279754323328191
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "slow-62018",
+    "seed": 62018,
+    "scenario": "slow",
+    "duration_s": 24.0,
+    "start_phase_rad": 5.026548245743669,
+    "direction": 1,
+    "start_xy_m": [
+      -0.07628970416484138,
+      -0.023877115563090048
+    ],
+    "goal_xy_m": [
+      -0.07132923872213652,
+      -0.026450336353161276
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "slow-62019",
+    "seed": 62019,
+    "scenario": "slow",
+    "duration_s": 24.0,
+    "start_phase_rad": 5.026548245743669,
+    "direction": -1,
+    "start_xy_m": [
+      -0.07478220202507142,
+      -0.02866128240692501
+    ],
+    "goal_xy_m": [
+      -0.07132923872213652,
+      -0.026450336353161276
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "moderate-62100",
+    "seed": 62100,
+    "scenario": "moderate",
+    "duration_s": 16.0,
+    "start_phase_rad": 0.0,
+    "direction": 1,
+    "start_xy_m": [
+      -0.004908300294281523,
+      0.002723728545107179
+    ],
+    "goal_xy_m": [
+      0.0,
+      0.0
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "moderate-62101",
+    "seed": 62101,
+    "scenario": "moderate",
+    "duration_s": 16.0,
+    "start_phase_rad": 0.0,
+    "direction": -1,
+    "start_xy_m": [
+      0.00011099669634866312,
+      -0.0015099119410408248
+    ],
+    "goal_xy_m": [
+      0.0,
+      0.0
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "moderate-62102",
+    "seed": 62102,
+    "scenario": "moderate",
+    "duration_s": 16.0,
+    "start_phase_rad": 1.2566370614359172,
+    "direction": 1,
+    "start_xy_m": [
+      0.06799139938341957,
+      0.030948344482669043
+    ],
+    "goal_xy_m": [
+      0.0713292387221365,
+      0.026450336353161297
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "moderate-62103",
+    "seed": 62103,
+    "scenario": "moderate",
+    "duration_s": 16.0,
+    "start_phase_rad": 1.2566370614359172,
+    "direction": -1,
+    "start_xy_m": [
+      0.06732753949537457,
+      0.027821338459002944
+    ],
+    "goal_xy_m": [
+      0.0713292387221365,
+      0.026450336353161297
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "moderate-62104",
+    "seed": 62104,
+    "scenario": "moderate",
+    "duration_s": 16.0,
+    "start_phase_rad": 2.5132741228718345,
+    "direction": 1,
+    "start_xy_m": [
+      0.04533790679378821,
+      -0.04127560208575351
+    ],
+    "goal_xy_m": [
+      0.04408389392193549,
+      -0.042797543233281915
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "moderate-62105",
+    "seed": 62105,
+    "scenario": "moderate",
+    "duration_s": 16.0,
+    "start_phase_rad": 2.5132741228718345,
+    "direction": -1,
+    "start_xy_m": [
+      0.04137658584459805,
+      -0.0405067481906094
+    ],
+    "goal_xy_m": [
+      0.04408389392193549,
+      -0.042797543233281915
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "moderate-62106",
+    "seed": 62106,
+    "scenario": "moderate",
+    "duration_s": 16.0,
+    "start_phase_rad": 3.7699111843077517,
+    "direction": 1,
+    "start_xy_m": [
+      -0.03983370067448349,
+      0.042744699498852554
+    ],
+    "goal_xy_m": [
+      -0.04408389392193548,
+      0.04279754323328191
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "moderate-62107",
+    "seed": 62107,
+    "scenario": "moderate",
+    "duration_s": 16.0,
+    "start_phase_rad": 3.7699111843077517,
+    "direction": -1,
+    "start_xy_m": [
+      -0.04032212705200002,
+      0.042053714185169046
+    ],
+    "goal_xy_m": [
+      -0.04408389392193548,
+      0.04279754323328191
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "moderate-62108",
+    "seed": 62108,
+    "scenario": "moderate",
+    "duration_s": 16.0,
+    "start_phase_rad": 5.026548245743669,
+    "direction": 1,
+    "start_xy_m": [
+      -0.07364209590736397,
+      -0.025413819319802095
+    ],
+    "goal_xy_m": [
+      -0.07132923872213652,
+      -0.026450336353161276
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "moderate-62109",
+    "seed": 62109,
+    "scenario": "moderate",
+    "duration_s": 16.0,
+    "start_phase_rad": 5.026548245743669,
+    "direction": -1,
+    "start_xy_m": [
+      -0.06874118512450368,
+      -0.030479711778630247
+    ],
+    "goal_xy_m": [
+      -0.07132923872213652,
+      -0.026450336353161276
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "moderate-62110",
+    "seed": 62110,
+    "scenario": "moderate",
+    "duration_s": 16.0,
+    "start_phase_rad": 0.0,
+    "direction": 1,
+    "start_xy_m": [
+      -0.0015685853814849959,
+      0.00208952012867595
+    ],
+    "goal_xy_m": [
+      0.0,
+      0.0
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "moderate-62111",
+    "seed": 62111,
+    "scenario": "moderate",
+    "duration_s": 16.0,
+    "start_phase_rad": 0.0,
+    "direction": -1,
+    "start_xy_m": [
+      -0.004902392989563111,
+      -0.001917549082742295
+    ],
+    "goal_xy_m": [
+      0.0,
+      0.0
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "moderate-62112",
+    "seed": 62112,
+    "scenario": "moderate",
+    "duration_s": 16.0,
+    "start_phase_rad": 1.2566370614359172,
+    "direction": 1,
+    "start_xy_m": [
+      0.06992541049704123,
+      0.024620005920278423
+    ],
+    "goal_xy_m": [
+      0.0713292387221365,
+      0.026450336353161297
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "moderate-62113",
+    "seed": 62113,
+    "scenario": "moderate",
+    "duration_s": 16.0,
+    "start_phase_rad": 1.2566370614359172,
+    "direction": -1,
+    "start_xy_m": [
+      0.07099170323268875,
+      0.02340045358683214
+    ],
+    "goal_xy_m": [
+      0.0713292387221365,
+      0.026450336353161297
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "moderate-62114",
+    "seed": 62114,
+    "scenario": "moderate",
+    "duration_s": 16.0,
+    "start_phase_rad": 2.5132741228718345,
+    "direction": 1,
+    "start_xy_m": [
+      0.04201752627254495,
+      -0.046428266193222
+    ],
+    "goal_xy_m": [
+      0.04408389392193549,
+      -0.042797543233281915
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "moderate-62115",
+    "seed": 62115,
+    "scenario": "moderate",
+    "duration_s": 16.0,
+    "start_phase_rad": 2.5132741228718345,
+    "direction": -1,
+    "start_xy_m": [
+      0.03936897118176242,
+      -0.0429816540017072
+    ],
+    "goal_xy_m": [
+      0.04408389392193549,
+      -0.042797543233281915
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "moderate-62116",
+    "seed": 62116,
+    "scenario": "moderate",
+    "duration_s": 16.0,
+    "start_phase_rad": 3.7699111843077517,
+    "direction": 1,
+    "start_xy_m": [
+      -0.039915587478109096,
+      0.03948846330450138
+    ],
+    "goal_xy_m": [
+      -0.04408389392193548,
+      0.04279754323328191
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "moderate-62117",
+    "seed": 62117,
+    "scenario": "moderate",
+    "duration_s": 16.0,
+    "start_phase_rad": 3.7699111843077517,
+    "direction": -1,
+    "start_xy_m": [
+      -0.04057701825482675,
+      0.04000790421376938
+    ],
+    "goal_xy_m": [
+      -0.04408389392193548,
+      0.04279754323328191
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "moderate-62118",
+    "seed": 62118,
+    "scenario": "moderate",
+    "duration_s": 16.0,
+    "start_phase_rad": 5.026548245743669,
+    "direction": 1,
+    "start_xy_m": [
+      -0.07354626734778999,
+      -0.023910058018001158
+    ],
+    "goal_xy_m": [
+      -0.07132923872213652,
+      -0.026450336353161276
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "moderate-62119",
+    "seed": 62119,
+    "scenario": "moderate",
+    "duration_s": 16.0,
+    "start_phase_rad": 5.026548245743669,
+    "direction": -1,
+    "start_xy_m": [
+      -0.06969229961825021,
+      -0.030532116827156723
+    ],
+    "goal_xy_m": [
+      -0.07132923872213652,
+      -0.026450336353161276
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "fast-62200",
+    "seed": 62200,
+    "scenario": "fast",
+    "duration_s": 12.0,
+    "start_phase_rad": 0.0,
+    "direction": 1,
+    "start_xy_m": [
+      0.0034919075100722083,
+      0.0030615440578682486
+    ],
+    "goal_xy_m": [
+      0.0,
+      0.0
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "fast-62201",
+    "seed": 62201,
+    "scenario": "fast",
+    "duration_s": 12.0,
+    "start_phase_rad": 0.0,
+    "direction": -1,
+    "start_xy_m": [
+      0.0012038804904996227,
+      0.004203794548274517
+    ],
+    "goal_xy_m": [
+      0.0,
+      0.0
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "fast-62202",
+    "seed": 62202,
+    "scenario": "fast",
+    "duration_s": 12.0,
+    "start_phase_rad": 1.2566370614359172,
+    "direction": 1,
+    "start_xy_m": [
+      0.06765586252087664,
+      0.030072618586030855
+    ],
+    "goal_xy_m": [
+      0.0713292387221365,
+      0.026450336353161297
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "fast-62203",
+    "seed": 62203,
+    "scenario": "fast",
+    "duration_s": 12.0,
+    "start_phase_rad": 1.2566370614359172,
+    "direction": -1,
+    "start_xy_m": [
+      0.06751131541586958,
+      0.02752643773217747
+    ],
+    "goal_xy_m": [
+      0.0713292387221365,
+      0.026450336353161297
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "fast-62204",
+    "seed": 62204,
+    "scenario": "fast",
+    "duration_s": 12.0,
+    "start_phase_rad": 2.5132741228718345,
+    "direction": 1,
+    "start_xy_m": [
+      0.044782174368625825,
+      -0.04383668305462725
+    ],
+    "goal_xy_m": [
+      0.04408389392193549,
+      -0.042797543233281915
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "fast-62205",
+    "seed": 62205,
+    "scenario": "fast",
+    "duration_s": 12.0,
+    "start_phase_rad": 2.5132741228718345,
+    "direction": -1,
+    "start_xy_m": [
+      0.0432132192311373,
+      -0.04076012671681306
+    ],
+    "goal_xy_m": [
+      0.04408389392193549,
+      -0.042797543233281915
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "fast-62206",
+    "seed": 62206,
+    "scenario": "fast",
+    "duration_s": 12.0,
+    "start_phase_rad": 3.7699111843077517,
+    "direction": 1,
+    "start_xy_m": [
+      -0.046642035765020094,
+      0.046760236150297
+    ],
+    "goal_xy_m": [
+      -0.04408389392193548,
+      0.04279754323328191
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "fast-62207",
+    "seed": 62207,
+    "scenario": "fast",
+    "duration_s": 12.0,
+    "start_phase_rad": 3.7699111843077517,
+    "direction": -1,
+    "start_xy_m": [
+      -0.04193086441429034,
+      0.04284855501145369
+    ],
+    "goal_xy_m": [
+      -0.04408389392193548,
+      0.04279754323328191
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "fast-62208",
+    "seed": 62208,
+    "scenario": "fast",
+    "duration_s": 12.0,
+    "start_phase_rad": 5.026548245743669,
+    "direction": 1,
+    "start_xy_m": [
+      -0.07622743565449752,
+      -0.022734867756908556
+    ],
+    "goal_xy_m": [
+      -0.07132923872213652,
+      -0.026450336353161276
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "fast-62209",
+    "seed": 62209,
+    "scenario": "fast",
+    "duration_s": 12.0,
+    "start_phase_rad": 5.026548245743669,
+    "direction": -1,
+    "start_xy_m": [
+      -0.06755540311373494,
+      -0.028571618318162576
+    ],
+    "goal_xy_m": [
+      -0.07132923872213652,
+      -0.026450336353161276
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "fast-62210",
+    "seed": 62210,
+    "scenario": "fast",
+    "duration_s": 12.0,
+    "start_phase_rad": 0.0,
+    "direction": 1,
+    "start_xy_m": [
+      -0.004318045518943089,
+      -0.004223213597077132
+    ],
+    "goal_xy_m": [
+      0.0,
+      0.0
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "fast-62211",
+    "seed": 62211,
+    "scenario": "fast",
+    "duration_s": 12.0,
+    "start_phase_rad": 0.0,
+    "direction": -1,
+    "start_xy_m": [
+      -0.002842494189886167,
+      -0.0033862124880863365
+    ],
+    "goal_xy_m": [
+      0.0,
+      0.0
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "fast-62212",
+    "seed": 62212,
+    "scenario": "fast",
+    "duration_s": 12.0,
+    "start_phase_rad": 1.2566370614359172,
+    "direction": 1,
+    "start_xy_m": [
+      0.07126515454431324,
+      0.022154874067767696
+    ],
+    "goal_xy_m": [
+      0.0713292387221365,
+      0.026450336353161297
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "fast-62213",
+    "seed": 62213,
+    "scenario": "fast",
+    "duration_s": 12.0,
+    "start_phase_rad": 1.2566370614359172,
+    "direction": -1,
+    "start_xy_m": [
+      0.07316754552422743,
+      0.02616189631665013
+    ],
+    "goal_xy_m": [
+      0.0713292387221365,
+      0.026450336353161297
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "fast-62214",
+    "seed": 62214,
+    "scenario": "fast",
+    "duration_s": 12.0,
+    "start_phase_rad": 2.5132741228718345,
+    "direction": 1,
+    "start_xy_m": [
+      0.03922942204787529,
+      -0.047178256798133617
+    ],
+    "goal_xy_m": [
+      0.04408389392193549,
+      -0.042797543233281915
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "fast-62215",
+    "seed": 62215,
+    "scenario": "fast",
+    "duration_s": 12.0,
+    "start_phase_rad": 2.5132741228718345,
+    "direction": -1,
+    "start_xy_m": [
+      0.04656572788985042,
+      -0.04021476946834546
+    ],
+    "goal_xy_m": [
+      0.04408389392193549,
+      -0.042797543233281915
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "fast-62216",
+    "seed": 62216,
+    "scenario": "fast",
+    "duration_s": 12.0,
+    "start_phase_rad": 3.7699111843077517,
+    "direction": 1,
+    "start_xy_m": [
+      -0.04768800610400157,
+      0.04642986621826681
+    ],
+    "goal_xy_m": [
+      -0.04408389392193548,
+      0.04279754323328191
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "fast-62217",
+    "seed": 62217,
+    "scenario": "fast",
+    "duration_s": 12.0,
+    "start_phase_rad": 3.7699111843077517,
+    "direction": -1,
+    "start_xy_m": [
+      -0.04515686239161381,
+      0.04771455728376899
+    ],
+    "goal_xy_m": [
+      -0.04408389392193548,
+      0.04279754323328191
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "fast-62218",
+    "seed": 62218,
+    "scenario": "fast",
+    "duration_s": 12.0,
+    "start_phase_rad": 5.026548245743669,
+    "direction": 1,
+    "start_xy_m": [
+      -0.07237121862932068,
+      -0.024836010031325087
+    ],
+    "goal_xy_m": [
+      -0.07132923872213652,
+      -0.026450336353161276
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "fast-62219",
+    "seed": 62219,
+    "scenario": "fast",
+    "duration_s": 12.0,
+    "start_phase_rad": 5.026548245743669,
+    "direction": -1,
+    "start_xy_m": [
+      -0.07378463688417553,
+      -0.029590432189194323
+    ],
+    "goal_xy_m": [
+      -0.07132923872213652,
+      -0.026450336353161276
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "highest-62300",
+    "seed": 62300,
+    "scenario": "highest",
+    "duration_s": 8.0,
+    "start_phase_rad": 0.0,
+    "direction": 1,
+    "start_xy_m": [
+      0.0016142344225940543,
+      0.003436475653739143
+    ],
+    "goal_xy_m": [
+      0.0,
+      0.0
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "highest-62301",
+    "seed": 62301,
+    "scenario": "highest",
+    "duration_s": 8.0,
+    "start_phase_rad": 0.0,
+    "direction": -1,
+    "start_xy_m": [
+      0.0029031009954044356,
+      -0.004652883325705229
+    ],
+    "goal_xy_m": [
+      0.0,
+      0.0
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "highest-62302",
+    "seed": 62302,
+    "scenario": "highest",
+    "duration_s": 8.0,
+    "start_phase_rad": 1.2566370614359172,
+    "direction": 1,
+    "start_xy_m": [
+      0.06855629621049322,
+      0.02644551210698838
+    ],
+    "goal_xy_m": [
+      0.0713292387221365,
+      0.026450336353161297
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "highest-62303",
+    "seed": 62303,
+    "scenario": "highest",
+    "duration_s": 8.0,
+    "start_phase_rad": 1.2566370614359172,
+    "direction": -1,
+    "start_xy_m": [
+      0.06765017547628385,
+      0.02844657622034742
+    ],
+    "goal_xy_m": [
+      0.0713292387221365,
+      0.026450336353161297
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "highest-62304",
+    "seed": 62304,
+    "scenario": "highest",
+    "duration_s": 8.0,
+    "start_phase_rad": 2.5132741228718345,
+    "direction": 1,
+    "start_xy_m": [
+      0.048762793781390444,
+      -0.04023815272744296
+    ],
+    "goal_xy_m": [
+      0.04408389392193549,
+      -0.042797543233281915
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "highest-62305",
+    "seed": 62305,
+    "scenario": "highest",
+    "duration_s": 8.0,
+    "start_phase_rad": 2.5132741228718345,
+    "direction": -1,
+    "start_xy_m": [
+      0.048991029752175605,
+      -0.0404312304565946
+    ],
+    "goal_xy_m": [
+      0.04408389392193549,
+      -0.042797543233281915
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "highest-62306",
+    "seed": 62306,
+    "scenario": "highest",
+    "duration_s": 8.0,
+    "start_phase_rad": 3.7699111843077517,
+    "direction": 1,
+    "start_xy_m": [
+      -0.04456049647994386,
+      0.04583784755989081
+    ],
+    "goal_xy_m": [
+      -0.04408389392193548,
+      0.04279754323328191
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "highest-62307",
+    "seed": 62307,
+    "scenario": "highest",
+    "duration_s": 8.0,
+    "start_phase_rad": 3.7699111843077517,
+    "direction": -1,
+    "start_xy_m": [
+      -0.04856559243586804,
+      0.03875994844754966
+    ],
+    "goal_xy_m": [
+      -0.04408389392193548,
+      0.04279754323328191
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "highest-62308",
+    "seed": 62308,
+    "scenario": "highest",
+    "duration_s": 8.0,
+    "start_phase_rad": 5.026548245743669,
+    "direction": 1,
+    "start_xy_m": [
+      -0.07346581199413646,
+      -0.022651709484560523
+    ],
+    "goal_xy_m": [
+      -0.07132923872213652,
+      -0.026450336353161276
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "highest-62309",
+    "seed": 62309,
+    "scenario": "highest",
+    "duration_s": 8.0,
+    "start_phase_rad": 5.026548245743669,
+    "direction": -1,
+    "start_xy_m": [
+      -0.07297814197815024,
+      -0.026936788628224604
+    ],
+    "goal_xy_m": [
+      -0.07132923872213652,
+      -0.026450336353161276
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "highest-62310",
+    "seed": 62310,
+    "scenario": "highest",
+    "duration_s": 8.0,
+    "start_phase_rad": 0.0,
+    "direction": 1,
+    "start_xy_m": [
+      0.0037763250172036826,
+      0.0038885928527287823
+    ],
+    "goal_xy_m": [
+      0.0,
+      0.0
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "highest-62311",
+    "seed": 62311,
+    "scenario": "highest",
+    "duration_s": 8.0,
+    "start_phase_rad": 0.0,
+    "direction": -1,
+    "start_xy_m": [
+      -0.0014436467716236424,
+      0.00290528310222712
+    ],
+    "goal_xy_m": [
+      0.0,
+      0.0
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "highest-62312",
+    "seed": 62312,
+    "scenario": "highest",
+    "duration_s": 8.0,
+    "start_phase_rad": 1.2566370614359172,
+    "direction": 1,
+    "start_xy_m": [
+      0.07356842688022591,
+      0.025026496362298353
+    ],
+    "goal_xy_m": [
+      0.0713292387221365,
+      0.026450336353161297
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "highest-62313",
+    "seed": 62313,
+    "scenario": "highest",
+    "duration_s": 8.0,
+    "start_phase_rad": 1.2566370614359172,
+    "direction": -1,
+    "start_xy_m": [
+      0.07261617943765887,
+      0.027179139232753367
+    ],
+    "goal_xy_m": [
+      0.0713292387221365,
+      0.026450336353161297
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "highest-62314",
+    "seed": 62314,
+    "scenario": "highest",
+    "duration_s": 8.0,
+    "start_phase_rad": 2.5132741228718345,
+    "direction": 1,
+    "start_xy_m": [
+      0.03916279581919421,
+      -0.04434578158923395
+    ],
+    "goal_xy_m": [
+      0.04408389392193549,
+      -0.042797543233281915
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "highest-62315",
+    "seed": 62315,
+    "scenario": "highest",
+    "duration_s": 8.0,
+    "start_phase_rad": 2.5132741228718345,
+    "direction": -1,
+    "start_xy_m": [
+      0.039783010955919046,
+      -0.04155565562896184
+    ],
+    "goal_xy_m": [
+      0.04408389392193549,
+      -0.042797543233281915
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "highest-62316",
+    "seed": 62316,
+    "scenario": "highest",
+    "duration_s": 8.0,
+    "start_phase_rad": 3.7699111843077517,
+    "direction": 1,
+    "start_xy_m": [
+      -0.047758361928967916,
+      0.04697728064485292
+    ],
+    "goal_xy_m": [
+      -0.04408389392193548,
+      0.04279754323328191
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "highest-62317",
+    "seed": 62317,
+    "scenario": "highest",
+    "duration_s": 8.0,
+    "start_phase_rad": 3.7699111843077517,
+    "direction": -1,
+    "start_xy_m": [
+      -0.0431952871664488,
+      0.04250351420613031
+    ],
+    "goal_xy_m": [
+      -0.04408389392193548,
+      0.04279754323328191
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "highest-62318",
+    "seed": 62318,
+    "scenario": "highest",
+    "duration_s": 8.0,
+    "start_phase_rad": 5.026548245743669,
+    "direction": 1,
+    "start_xy_m": [
+      -0.0687377108402008,
+      -0.025794791635005233
+    ],
+    "goal_xy_m": [
+      -0.07132923872213652,
+      -0.026450336353161276
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "highest-62319",
+    "seed": 62319,
+    "scenario": "highest",
+    "duration_s": 8.0,
+    "start_phase_rad": 5.026548245743669,
+    "direction": -1,
+    "start_xy_m": [
+      -0.06955637578939358,
+      -0.022165458919520035
+    ],
+    "goal_xy_m": [
+      -0.07132923872213652,
+      -0.026450336353161276
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "variable-62400",
+    "seed": 62400,
+    "scenario": "variable",
+    "duration_s": 16.0,
+    "start_phase_rad": 0.0,
+    "direction": 1,
+    "start_xy_m": [
+      -0.0040926737513847095,
+      -0.00011616671291190487
+    ],
+    "goal_xy_m": [
+      0.0,
+      0.0
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "variable-62401",
+    "seed": 62401,
+    "scenario": "variable",
+    "duration_s": 16.0,
+    "start_phase_rad": 0.0,
+    "direction": -1,
+    "start_xy_m": [
+      -0.0011333266961090016,
+      0.0012258968045820544
+    ],
+    "goal_xy_m": [
+      0.0,
+      0.0
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "variable-62402",
+    "seed": 62402,
+    "scenario": "variable",
+    "duration_s": 16.0,
+    "start_phase_rad": 1.2566370614359172,
+    "direction": 1,
+    "start_xy_m": [
+      0.06862404479606322,
+      0.02292933084665908
+    ],
+    "goal_xy_m": [
+      0.0713292387221365,
+      0.026450336353161297
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "variable-62403",
+    "seed": 62403,
+    "scenario": "variable",
+    "duration_s": 16.0,
+    "start_phase_rad": 1.2566370614359172,
+    "direction": -1,
+    "start_xy_m": [
+      0.07267972040445636,
+      0.022394854279143398
+    ],
+    "goal_xy_m": [
+      0.0713292387221365,
+      0.026450336353161297
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "variable-62404",
+    "seed": 62404,
+    "scenario": "variable",
+    "duration_s": 16.0,
+    "start_phase_rad": 2.5132741228718345,
+    "direction": 1,
+    "start_xy_m": [
+      0.045628188083027016,
+      -0.040678486204236336
+    ],
+    "goal_xy_m": [
+      0.04408389392193549,
+      -0.042797543233281915
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "variable-62405",
+    "seed": 62405,
+    "scenario": "variable",
+    "duration_s": 16.0,
+    "start_phase_rad": 2.5132741228718345,
+    "direction": -1,
+    "start_xy_m": [
+      0.045458092146888646,
+      -0.03855491255992919
+    ],
+    "goal_xy_m": [
+      0.04408389392193549,
+      -0.042797543233281915
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "variable-62406",
+    "seed": 62406,
+    "scenario": "variable",
+    "duration_s": 16.0,
+    "start_phase_rad": 3.7699111843077517,
+    "direction": 1,
+    "start_xy_m": [
+      -0.04423289638334376,
+      0.0452773838085579
+    ],
+    "goal_xy_m": [
+      -0.04408389392193548,
+      0.04279754323328191
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "variable-62407",
+    "seed": 62407,
+    "scenario": "variable",
+    "duration_s": 16.0,
+    "start_phase_rad": 3.7699111843077517,
+    "direction": -1,
+    "start_xy_m": [
+      -0.04403285056629479,
+      0.045464004541840214
+    ],
+    "goal_xy_m": [
+      -0.04408389392193548,
+      0.04279754323328191
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "variable-62408",
+    "seed": 62408,
+    "scenario": "variable",
+    "duration_s": 16.0,
+    "start_phase_rad": 5.026548245743669,
+    "direction": 1,
+    "start_xy_m": [
+      -0.07116516842648718,
+      -0.02883959568974527
+    ],
+    "goal_xy_m": [
+      -0.07132923872213652,
+      -0.026450336353161276
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "variable-62409",
+    "seed": 62409,
+    "scenario": "variable",
+    "duration_s": 16.0,
+    "start_phase_rad": 5.026548245743669,
+    "direction": -1,
+    "start_xy_m": [
+      -0.0699385988692446,
+      -0.027201697470286283
+    ],
+    "goal_xy_m": [
+      -0.07132923872213652,
+      -0.026450336353161276
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "variable-62410",
+    "seed": 62410,
+    "scenario": "variable",
+    "duration_s": 16.0,
+    "start_phase_rad": 0.0,
+    "direction": 1,
+    "start_xy_m": [
+      -0.0037774601169514688,
+      -0.0009295704533236271
+    ],
+    "goal_xy_m": [
+      0.0,
+      0.0
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "variable-62411",
+    "seed": 62411,
+    "scenario": "variable",
+    "duration_s": 16.0,
+    "start_phase_rad": 0.0,
+    "direction": -1,
+    "start_xy_m": [
+      -0.0031836163997622335,
+      0.0022816837909857245
+    ],
+    "goal_xy_m": [
+      0.0,
+      0.0
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "variable-62412",
+    "seed": 62412,
+    "scenario": "variable",
+    "duration_s": 16.0,
+    "start_phase_rad": 1.2566370614359172,
+    "direction": 1,
+    "start_xy_m": [
+      0.0694560486394199,
+      0.021542908449670745
+    ],
+    "goal_xy_m": [
+      0.0713292387221365,
+      0.026450336353161297
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "variable-62413",
+    "seed": 62413,
+    "scenario": "variable",
+    "duration_s": 16.0,
+    "start_phase_rad": 1.2566370614359172,
+    "direction": -1,
+    "start_xy_m": [
+      0.07031749649652326,
+      0.028986700674352037
+    ],
+    "goal_xy_m": [
+      0.0713292387221365,
+      0.026450336353161297
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "variable-62414",
+    "seed": 62414,
+    "scenario": "variable",
+    "duration_s": 16.0,
+    "start_phase_rad": 2.5132741228718345,
+    "direction": 1,
+    "start_xy_m": [
+      0.04448408168748433,
+      -0.04500441948001326
+    ],
+    "goal_xy_m": [
+      0.04408389392193549,
+      -0.042797543233281915
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "variable-62415",
+    "seed": 62415,
+    "scenario": "variable",
+    "duration_s": 16.0,
+    "start_phase_rad": 2.5132741228718345,
+    "direction": -1,
+    "start_xy_m": [
+      0.040548086855560536,
+      -0.046813103899948375
+    ],
+    "goal_xy_m": [
+      0.04408389392193549,
+      -0.042797543233281915
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "variable-62416",
+    "seed": 62416,
+    "scenario": "variable",
+    "duration_s": 16.0,
+    "start_phase_rad": 3.7699111843077517,
+    "direction": 1,
+    "start_xy_m": [
+      -0.043845187624148844,
+      0.03842251227530203
+    ],
+    "goal_xy_m": [
+      -0.04408389392193548,
+      0.04279754323328191
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "variable-62417",
+    "seed": 62417,
+    "scenario": "variable",
+    "duration_s": 16.0,
+    "start_phase_rad": 3.7699111843077517,
+    "direction": -1,
+    "start_xy_m": [
+      -0.04891732241579081,
+      0.04146536273439006
+    ],
+    "goal_xy_m": [
+      -0.04408389392193548,
+      0.04279754323328191
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "variable-62418",
+    "seed": 62418,
+    "scenario": "variable",
+    "duration_s": 16.0,
+    "start_phase_rad": 5.026548245743669,
+    "direction": 1,
+    "start_xy_m": [
+      -0.0665051432466451,
+      -0.026071823264144423
+    ],
+    "goal_xy_m": [
+      -0.07132923872213652,
+      -0.026450336353161276
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "variable-62419",
+    "seed": 62419,
+    "scenario": "variable",
+    "duration_s": 16.0,
+    "start_phase_rad": 5.026548245743669,
+    "direction": -1,
+    "start_xy_m": [
+      -0.07432483135497313,
+      -0.03059900544040194
+    ],
+    "goal_xy_m": [
+      -0.07132923872213652,
+      -0.026450336353161276
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "id": "disturbance-62500",
+    "seed": 62500,
+    "scenario": "disturbance",
+    "duration_s": 16.0,
+    "start_phase_rad": 0.0,
+    "direction": 1,
+    "start_xy_m": [
+      0.0016125205428959895,
+      -0.0015733194332480695
+    ],
+    "goal_xy_m": [
+      0.0,
+      0.0
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ],
+    "pulse": {
+      "start_tick": 2560,
+      "end_tick": 2600,
+      "force_xy_n": [
+        -0.016630080235243445,
+        -0.036379120816333176
+      ]
+    }
+  },
+  {
+    "id": "disturbance-62501",
+    "seed": 62501,
+    "scenario": "disturbance",
+    "duration_s": 16.0,
+    "start_phase_rad": 0.0,
+    "direction": -1,
+    "start_xy_m": [
+      -0.004766614919573369,
+      -0.004546711349884073
+    ],
+    "goal_xy_m": [
+      0.0,
+      0.0
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ],
+    "pulse": {
+      "start_tick": 2560,
+      "end_tick": 2600,
+      "force_xy_n": [
+        0.016630080235243445,
+        0.036379120816333176
+      ]
+    }
+  },
+  {
+    "id": "disturbance-62502",
+    "seed": 62502,
+    "scenario": "disturbance",
+    "duration_s": 16.0,
+    "start_phase_rad": 1.2566370614359172,
+    "direction": 1,
+    "start_xy_m": [
+      0.07433327609040884,
+      0.024207784621768577
+    ],
+    "goal_xy_m": [
+      0.0713292387221365,
+      0.026450336353161297
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ],
+    "pulse": {
+      "start_tick": 2880,
+      "end_tick": 2920,
+      "force_xy_n": [
+        0.028088961537631924,
+        0.028478241514135565
+      ]
+    }
+  },
+  {
+    "id": "disturbance-62503",
+    "seed": 62503,
+    "scenario": "disturbance",
+    "duration_s": 16.0,
+    "start_phase_rad": 1.2566370614359172,
+    "direction": -1,
+    "start_xy_m": [
+      0.07018090256465467,
+      0.026062686285603136
+    ],
+    "goal_xy_m": [
+      0.0713292387221365,
+      0.026450336353161297
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ],
+    "pulse": {
+      "start_tick": 2880,
+      "end_tick": 2920,
+      "force_xy_n": [
+        0.02443008440811012,
+        0.031672874448218535
+      ]
+    }
+  },
+  {
+    "id": "disturbance-62504",
+    "seed": 62504,
+    "scenario": "disturbance",
+    "duration_s": 16.0,
+    "start_phase_rad": 2.5132741228718345,
+    "direction": 1,
+    "start_xy_m": [
+      0.04636966442523107,
+      -0.046150214941876995
+    ],
+    "goal_xy_m": [
+      0.04408389392193549,
+      -0.042797543233281915
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ],
+    "pulse": {
+      "start_tick": 3200,
+      "end_tick": 3240,
+      "force_xy_n": [
+        0.01094410955548818,
+        -0.038473711362922505
+      ]
+    }
+  },
+  {
+    "id": "disturbance-62505",
+    "seed": 62505,
+    "scenario": "disturbance",
+    "duration_s": 16.0,
+    "start_phase_rad": 2.5132741228718345,
+    "direction": -1,
+    "start_xy_m": [
+      0.04539844775212733,
+      -0.04215374755109757
+    ],
+    "goal_xy_m": [
+      0.04408389392193549,
+      -0.042797543233281915
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ],
+    "pulse": {
+      "start_tick": 3200,
+      "end_tick": 3240,
+      "force_xy_n": [
+        -0.02562096606200895,
+        -0.030717521027084617
+      ]
+    }
+  },
+  {
+    "id": "disturbance-62506",
+    "seed": 62506,
+    "scenario": "disturbance",
+    "duration_s": 16.0,
+    "start_phase_rad": 3.7699111843077517,
+    "direction": 1,
+    "start_xy_m": [
+      -0.04384195695346808,
+      0.03953577682771108
+    ],
+    "goal_xy_m": [
+      -0.04408389392193548,
+      0.04279754323328191
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ],
+    "pulse": {
+      "start_tick": 3520,
+      "end_tick": 3560,
+      "force_xy_n": [
+        0.029581930356018415,
+        -0.0269241415167072
+      ]
+    }
+  },
+  {
+    "id": "disturbance-62507",
+    "seed": 62507,
+    "scenario": "disturbance",
+    "duration_s": 16.0,
+    "start_phase_rad": 3.7699111843077517,
+    "direction": -1,
+    "start_xy_m": [
+      -0.043156839399863874,
+      0.04772442372723759
+    ],
+    "goal_xy_m": [
+      -0.04408389392193548,
+      0.04279754323328191
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ],
+    "pulse": {
+      "start_tick": 3520,
+      "end_tick": 3560,
+      "force_xy_n": [
+        0.028790046878574085,
+        0.027769285203791374
+      ]
+    }
+  },
+  {
+    "id": "disturbance-62508",
+    "seed": 62508,
+    "scenario": "disturbance",
+    "duration_s": 16.0,
+    "start_phase_rad": 5.026548245743669,
+    "direction": 1,
+    "start_xy_m": [
+      -0.06638664306807163,
+      -0.023876355134655955
+    ],
+    "goal_xy_m": [
+      -0.07132923872213652,
+      -0.026450336353161276
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ],
+    "pulse": {
+      "start_tick": 3840,
+      "end_tick": 3880,
+      "force_xy_n": [
+        -0.006435389472791716,
+        -0.039478928079843836
+      ]
+    }
+  },
+  {
+    "id": "disturbance-62509",
+    "seed": 62509,
+    "scenario": "disturbance",
+    "duration_s": 16.0,
+    "start_phase_rad": 5.026548245743669,
+    "direction": -1,
+    "start_xy_m": [
+      -0.0742886349623478,
+      -0.02766435876686758
+    ],
+    "goal_xy_m": [
+      -0.07132923872213652,
+      -0.026450336353161276
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ],
+    "pulse": {
+      "start_tick": 3840,
+      "end_tick": 3880,
+      "force_xy_n": [
+        0.019786861283204303,
+        0.034763200666210685
+      ]
+    }
+  },
+  {
+    "id": "disturbance-62510",
+    "seed": 62510,
+    "scenario": "disturbance",
+    "duration_s": 16.0,
+    "start_phase_rad": 0.0,
+    "direction": 1,
+    "start_xy_m": [
+      -0.0043232796696815725,
+      -0.0032978725625763695
+    ],
+    "goal_xy_m": [
+      0.0,
+      0.0
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ],
+    "pulse": {
+      "start_tick": 2560,
+      "end_tick": 2600,
+      "force_xy_n": [
+        -0.036379120816333176,
+        0.016630080235243445
+      ]
+    }
+  },
+  {
+    "id": "disturbance-62511",
+    "seed": 62511,
+    "scenario": "disturbance",
+    "duration_s": 16.0,
+    "start_phase_rad": 0.0,
+    "direction": -1,
+    "start_xy_m": [
+      -0.00034401900530097156,
+      0.0011964731232571614
+    ],
+    "goal_xy_m": [
+      0.0,
+      0.0
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ],
+    "pulse": {
+      "start_tick": 2560,
+      "end_tick": 2600,
+      "force_xy_n": [
+        0.036379120816333176,
+        -0.016630080235243445
+      ]
+    }
+  },
+  {
+    "id": "disturbance-62512",
+    "seed": 62512,
+    "scenario": "disturbance",
+    "duration_s": 16.0,
+    "start_phase_rad": 1.2566370614359172,
+    "direction": 1,
+    "start_xy_m": [
+      0.06831022349733071,
+      0.026732673550825828
+    ],
+    "goal_xy_m": [
+      0.0713292387221365,
+      0.026450336353161297
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ],
+    "pulse": {
+      "start_tick": 2880,
+      "end_tick": 2920,
+      "force_xy_n": [
+        -0.028478241514135565,
+        0.028088961537631924
+      ]
+    }
+  },
+  {
+    "id": "disturbance-62513",
+    "seed": 62513,
+    "scenario": "disturbance",
+    "duration_s": 16.0,
+    "start_phase_rad": 1.2566370614359172,
+    "direction": -1,
+    "start_xy_m": [
+      0.06959786641548858,
+      0.028031589642151213
+    ],
+    "goal_xy_m": [
+      0.0713292387221365,
+      0.026450336353161297
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ],
+    "pulse": {
+      "start_tick": 2880,
+      "end_tick": 2920,
+      "force_xy_n": [
+        -0.031672874448218535,
+        0.02443008440811012
+      ]
+    }
+  },
+  {
+    "id": "disturbance-62514",
+    "seed": 62514,
+    "scenario": "disturbance",
+    "duration_s": 16.0,
+    "start_phase_rad": 2.5132741228718345,
+    "direction": 1,
+    "start_xy_m": [
+      0.04898996209325456,
+      -0.04150289455679158
+    ],
+    "goal_xy_m": [
+      0.04408389392193549,
+      -0.042797543233281915
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ],
+    "pulse": {
+      "start_tick": 3200,
+      "end_tick": 3240,
+      "force_xy_n": [
+        -0.038473711362922505,
+        -0.01094410955548818
+      ]
+    }
+  },
+  {
+    "id": "disturbance-62515",
+    "seed": 62515,
+    "scenario": "disturbance",
+    "duration_s": 16.0,
+    "start_phase_rad": 2.5132741228718345,
+    "direction": -1,
+    "start_xy_m": [
+      0.04659784494769895,
+      -0.04769024806628615
+    ],
+    "goal_xy_m": [
+      0.04408389392193549,
+      -0.042797543233281915
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ],
+    "pulse": {
+      "start_tick": 3200,
+      "end_tick": 3240,
+      "force_xy_n": [
+        -0.030717521027084617,
+        0.02562096606200895
+      ]
+    }
+  },
+  {
+    "id": "disturbance-62516",
+    "seed": 62516,
+    "scenario": "disturbance",
+    "duration_s": 16.0,
+    "start_phase_rad": 3.7699111843077517,
+    "direction": 1,
+    "start_xy_m": [
+      -0.04234521419344895,
+      0.0383246668558612
+    ],
+    "goal_xy_m": [
+      -0.04408389392193548,
+      0.04279754323328191
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ],
+    "pulse": {
+      "start_tick": 3520,
+      "end_tick": 3560,
+      "force_xy_n": [
+        0.0269241415167072,
+        0.029581930356018415
+      ]
+    }
+  },
+  {
+    "id": "disturbance-62517",
+    "seed": 62517,
+    "scenario": "disturbance",
+    "duration_s": 16.0,
+    "start_phase_rad": 3.7699111843077517,
+    "direction": -1,
+    "start_xy_m": [
+      -0.04752185983487573,
+      0.046948611280275256
+    ],
+    "goal_xy_m": [
+      -0.04408389392193548,
+      0.04279754323328191
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ],
+    "pulse": {
+      "start_tick": 3520,
+      "end_tick": 3560,
+      "force_xy_n": [
+        -0.027769285203791374,
+        0.028790046878574085
+      ]
+    }
+  },
+  {
+    "id": "disturbance-62518",
+    "seed": 62518,
+    "scenario": "disturbance",
+    "duration_s": 16.0,
+    "start_phase_rad": 5.026548245743669,
+    "direction": 1,
+    "start_xy_m": [
+      -0.0711921052436636,
+      -0.024415192839104705
+    ],
+    "goal_xy_m": [
+      -0.07132923872213652,
+      -0.026450336353161276
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ],
+    "pulse": {
+      "start_tick": 3840,
+      "end_tick": 3880,
+      "force_xy_n": [
+        -0.039478928079843836,
+        0.006435389472791716
+      ]
+    }
+  },
+  {
+    "id": "disturbance-62519",
+    "seed": 62519,
+    "scenario": "disturbance",
+    "duration_s": 16.0,
+    "start_phase_rad": 5.026548245743669,
+    "direction": -1,
+    "start_xy_m": [
+      -0.0755092164745357,
+      -0.02350792559943551
+    ],
+    "goal_xy_m": [
+      -0.07132923872213652,
+      -0.026450336353161276
+    ],
+    "initial_velocity_xy_m_s": [
+      0.0,
+      0.0
+    ],
+    "pulse": {
+      "start_tick": 3840,
+      "end_tick": 3880,
+      "force_xy_n": [
+        0.034763200666210685,
+        -0.019786861283204303
+      ]
+    }
+  }
+]

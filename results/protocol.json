@@ -1,0 +1,46 @@
+{
+  "identity": {
+    "sources": {
+      "continuous.py": "749bfdd8dd98eefb0a3959bd5cb8f0afab70463bd35d97d7d6f13689c28e860c",
+      "nominal.py": "c5a6c779f1ba283822d5cca434df58b80203c86be94aeb1f036cffb1691f168b",
+      "execution.py": "2429d38a26ab975d43703e0cba1c5062d6aab21b7acd5a32043cacc7023d52b1",
+      "bc_contract.py": "009c40742c9db594674232972436a9341cfb94c4973c2c6166a7c071102d8e14",
+      "figure_eight.py": "b6078224a0eb104759f7adea386ff0d9e63fa9f1857b0d58d770c5b759ce7ee0",
+      "figure_eight_bc.py": "ddd76b1762f45ba768f18040e804e996cdec125d7426c4dca4f9d1a1494c3a1e",
+      "figure_eight_dagger.py": "094ded514f62a6ea66339ab5f5ed39770c2d1daf21386a9b5b0b74b56727c8db",
+      "transmission_probe.py": "3152166a994e29fcd4218c7d23b927ff572cd78dd45282f1ccc1617fd0e40ef0",
+      "dual_rocker_transfer.py": "05687e83a4f778053b30afa54ecee324c3d4e71aa9ddcdb5fdd9edebf29ff21d",
+      "dual_rocker.py": "40102b18a2321a154d1b732b5c853c1049d1b9066be51fa4b4eae144928e722a",
+      "model.py": "a762fbe5e6d8a1546626cba0438ccd79c186b25eb02f9020bee9df7bd96db630",
+      "figure_eight_final.py": "0bf96d2f73950a4640335011d1738cd4b32889ba7b0990b43ef209ff484dbe71"
+    },
+    "model_sha256": "829951344d7e1be379d8364401f08138d37d303b551517858fa00ec98ba394a7",
+    "checkpoint_sha256": "43511ed5c8819bd823c46071f0af860d7276602bad3fb8c2ff60e2c915668026",
+    "foundation_sha256": "95700e8273a7838ef5fb75c2c8a484e953fa7c798f36eb7049e9c1b107849afc",
+    "nominal_sha256": "5a42f4d8f2a6b40c3816a30f78016143fa4c28fd442ea15ceb35027596ee7c27",
+    "panda_protocol_sha256": "17411ed60034f33c8a330c18ad11d4c8507b8c1a14faeb2a698a8f48a4e47f32",
+    "panda_cases_sha256": "0a85b5643b263fd4d085c25b89278ec39b79c5eec4b0dded21f07e7485816a38",
+    "scorer": {
+      "rmse_m": 0.015,
+      "peak_m": 0.03,
+      "tolerance_m": 0.015,
+      "fraction": 0.9,
+      "gate_half_width_m": 0.024,
+      "dwell_ticks": 250,
+      "settling_s": 4.0,
+      "recovery_ticks": 100,
+      "ambiguity_m": 0.002
+    },
+    "controllers": [
+      "teacher",
+      "behavior-cloning"
+    ],
+    "python": "3.12.0",
+    "mujoco": "3.14.0",
+    "numpy": "1.26.3",
+    "torch": "2.2.0+cu118",
+    "note": "Current reference position, velocity, acceleration are available to both Twin Screw controllers."
+  },
+  "cases_sha256": "0a85b5643b263fd4d085c25b89278ec39b79c5eec4b0dded21f07e7485816a38",
+  "protocol_version": "twin-screw-figure-eight-v1"
+}

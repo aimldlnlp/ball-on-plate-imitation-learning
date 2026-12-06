@@ -1,0 +1,17 @@
+[
+  {
+    "case": "highest-62300",
+    "path": "results/traces/highest-62300.npz",
+    "sha256": "a2b1d91ba064907baf41b195bd804cc05732e66d03cd69397a09e2d811e4ac95"
+  },
+  {
+    "case": "highest-62301",
+    "path": "results/traces/highest-62301.npz",
+    "sha256": "1ab5283a5531e225e2d8d8337949f332ba69bf5646ee8657edbab3dea1b629a3"
+  },
+  {
+    "case": "disturbance-62514",
+    "path": "results/traces/disturbance-62514.npz",
+    "sha256": "38ecbd52377171050d044fcc568ec5017e7b1da3d9b797d8e0a375348c2a30aa"
+  }
+]

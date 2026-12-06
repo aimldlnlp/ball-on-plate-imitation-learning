@@ -1,0 +1,241 @@
+<mujoco model="dual-rocker-4-ball">
+  <compiler angle="radian" autolimits="true" />
+  <option timestep="0.002" gravity="0 0 -9.81" cone="elliptic" integrator="implicitfast" iterations="60" tolerance="1e-10" />
+  <visual>
+    <global offwidth="1920" offheight="1080" />
+    <quality shadowsize="2048" offsamples="4" />
+    <headlight ambient=".26 .25 .24" diffuse=".22 .22 .22" />
+  </visual>
+  <asset>
+    <material name="porcelain" rgba=".84 .82 .77 1" specular=".38" shininess=".36" />
+    <material name="graphite" rgba=".14 .16 .18 1" specular=".45" shininess=".38" />
+    <material name="champagne" rgba=".71 .52 .31 1" specular=".88" shininess=".65" />
+    <material name="steel" rgba=".56 .61 .65 1" specular=".78" shininess=".62" />
+    <material name="ball_finish" rgba=".87 .57 .24 1" specular=".99" shininess=".80" />
+    <material name="twin_porcelain" rgba="0.9607843137254902 0.9568627450980393 0.9411764705882353 1" specular="0.2216" shininess="0.6799999999999999" />
+    <material name="twin_graphite" rgba="0.1450980392156863 0.1568627450980392 0.17647058823529413 1" specular="0.34640000000000004" shininess="0.64" />
+    <material name="twin_champagne" rgba="0.7137254901960784 0.6 0.4627450980392157 1" specular="0.5856" shininess="0.69" />
+    <material name="twin_titanium" rgba="0.5882352941176471 0.6078431372549019 0.6196078431372549 1" specular="0.5856" shininess="0.72" />
+    <material name="twin_rubber" rgba="0.08235294117647059 0.09019607843137255 0.10196078431372549 1" specular="0.19039999999999999" shininess="0.43999999999999995" />
+    <material name="twin_ball" rgba="0.8470588235294118 0.7803921568627451 0.6901960784313725 1" specular="0.5856" shininess="0.78" />
+    <material name="twin_surface" rgba="0.2196078431372549 0.25098039215686274 0.26666666666666666 1" specular="0.2632" shininess="0.42000000000000004" />
+    <material name="twin_machined" rgba="0.6941176470588235 0.7254901960784313 0.7333333333333333 1" specular="0.5544" shininess="0.7" />
+    <texture name="studio" type="skybox" builtin="gradient" rgb1=".91 .92 .92" rgb2=".77 .77 .75" width="64" height="128" />
+    <material name="studio_floor" rgba=".72 .71 .68 1" shininess=".07" />
+    <mesh name="pitch_yoke" file="dihedral-mesh/pitch_yoke.obj" />
+    <mesh name="work_surface" file="dihedral-mesh/work_surface.obj" />
+    <mesh name="tray_rim" file="dihedral-mesh/tray_rim.obj" />
+    <mesh name="ball_skin" file="dihedral-mesh/ball_skin.obj" />
+    <mesh name="roll_rod_web" file="dihedral-mesh/roll_rod_web.obj" />
+    <mesh name="roll_upper_clevis" file="dihedral-mesh/roll_upper_clevis.obj" />
+    <mesh name="roll_upper_pin" file="dihedral-mesh/roll_upper_pin.obj" />
+    <mesh name="pitch_rod_web" file="dihedral-mesh/pitch_rod_web.obj" />
+    <mesh name="pitch_upper_clevis" file="dihedral-mesh/pitch_upper_clevis.obj" />
+    <mesh name="pitch_upper_pin" file="dihedral-mesh/pitch_upper_pin.obj" />
+    <mesh name="gimbal_bulkhead" file="dihedral-mesh/gimbal_bulkhead.obj" />
+    <mesh name="roll_column_-1" file="dihedral-mesh/roll_column_-1.obj" />
+    <mesh name="roll_rail_-1" file="dihedral-mesh/roll_rail_-1.obj" />
+    <mesh name="roll_column_1" file="dihedral-mesh/roll_column_1.obj" />
+    <mesh name="roll_rail_1" file="dihedral-mesh/roll_rail_1.obj" />
+    <mesh name="roll_motor_head" file="dihedral-mesh/roll_motor_head.obj" />
+    <mesh name="roll_bridge_head" file="dihedral-mesh/roll_bridge_head.obj" />
+    <mesh name="roll_bearing_head" file="dihedral-mesh/roll_bearing_head.obj" />
+    <mesh name="roll_gimbal_rib" file="dihedral-mesh/roll_gimbal_rib.obj" />
+    <mesh name="roll_bearing_seat" file="dihedral-mesh/roll_bearing_seat.obj" />
+    <mesh name="roll_spindle" file="dihedral-mesh/roll_spindle.obj" />
+    <mesh name="roll_lead" file="dihedral-mesh/roll_lead.obj" />
+    <mesh name="roll_rotor_vane" file="dihedral-mesh/roll_rotor_vane.obj" />
+    <mesh name="roll_rotor_cap" file="dihedral-mesh/roll_rotor_cap.obj" />
+    <mesh name="roll_crosshead" file="dihedral-mesh/roll_crosshead.obj" />
+    <mesh name="roll_carriage_pad_-1" file="dihedral-mesh/roll_carriage_pad_-1.obj" />
+    <mesh name="roll_carriage_pad_1" file="dihedral-mesh/roll_carriage_pad_1.obj" />
+    <mesh name="roll_yoke_-7.3" file="dihedral-mesh/roll_yoke_-7.3.obj" />
+    <mesh name="roll_slot_-7.3" file="dihedral-mesh/roll_slot_-7.3.obj" />
+    <mesh name="roll_yoke_7.3" file="dihedral-mesh/roll_yoke_7.3.obj" />
+    <mesh name="roll_slot_7.3" file="dihedral-mesh/roll_slot_7.3.obj" />
+    <mesh name="roll_output_web" file="dihedral-mesh/roll_output_web.obj" />
+    <mesh name="roll_roller" file="dihedral-mesh/roll_roller.obj" />
+    <mesh name="pitch_column_-1" file="dihedral-mesh/pitch_column_-1.obj" />
+    <mesh name="pitch_rail_-1" file="dihedral-mesh/pitch_rail_-1.obj" />
+    <mesh name="pitch_column_1" file="dihedral-mesh/pitch_column_1.obj" />
+    <mesh name="pitch_rail_1" file="dihedral-mesh/pitch_rail_1.obj" />
+    <mesh name="pitch_motor_head" file="dihedral-mesh/pitch_motor_head.obj" />
+    <mesh name="pitch_bridge_head" file="dihedral-mesh/pitch_bridge_head.obj" />
+    <mesh name="pitch_bearing_head" file="dihedral-mesh/pitch_bearing_head.obj" />
+    <mesh name="pitch_gimbal_rib" file="dihedral-mesh/pitch_gimbal_rib.obj" />
+    <mesh name="pitch_bearing_seat" file="dihedral-mesh/pitch_bearing_seat.obj" />
+    <mesh name="pitch_spindle" file="dihedral-mesh/pitch_spindle.obj" />
+    <mesh name="pitch_lead" file="dihedral-mesh/pitch_lead.obj" />
+    <mesh name="pitch_rotor_vane" file="dihedral-mesh/pitch_rotor_vane.obj" />
+    <mesh name="pitch_rotor_cap" file="dihedral-mesh/pitch_rotor_cap.obj" />
+    <mesh name="pitch_crosshead" file="dihedral-mesh/pitch_crosshead.obj" />
+    <mesh name="pitch_carriage_pad_-1" file="dihedral-mesh/pitch_carriage_pad_-1.obj" />
+    <mesh name="pitch_carriage_pad_1" file="dihedral-mesh/pitch_carriage_pad_1.obj" />
+    <mesh name="pitch_yoke_-7.3" file="dihedral-mesh/pitch_yoke_-7.3.obj" />
+    <mesh name="pitch_slot_-7.3" file="dihedral-mesh/pitch_slot_-7.3.obj" />
+    <mesh name="pitch_yoke_7.3" file="dihedral-mesh/pitch_yoke_7.3.obj" />
+    <mesh name="pitch_slot_7.3" file="dihedral-mesh/pitch_slot_7.3.obj" />
+    <mesh name="pitch_output_web" file="dihedral-mesh/pitch_output_web.obj" />
+    <mesh name="pitch_roller" file="dihedral-mesh/pitch_roller.obj" />
+    <mesh name="integrated_rail_x" file="dihedral-mesh/integrated_rail_x.obj" />
+    <mesh name="integrated_rail_y" file="dihedral-mesh/integrated_rail_y.obj" />
+    <mesh name="central_diaphragm" file="dihedral-mesh/central_diaphragm.obj" />
+    <mesh name="roll_motor_saddle" file="dihedral-mesh/roll_motor_saddle.obj" />
+    <mesh name="roll_column_register_-1" file="dihedral-mesh/roll_column_register_-1.obj" />
+    <mesh name="roll_column_register_1" file="dihedral-mesh/roll_column_register_1.obj" />
+    <mesh name="pitch_motor_saddle" file="dihedral-mesh/pitch_motor_saddle.obj" />
+    <mesh name="pitch_column_register_-1" file="dihedral-mesh/pitch_column_register_-1.obj" />
+    <mesh name="pitch_column_register_1" file="dihedral-mesh/pitch_column_register_1.obj" />
+  </asset>
+  <worldbody>
+    <geom name="floor" type="plane" material="studio_floor" size="0 0 .1" />
+    <light pos="-.7 -.8 1.4" dir=".4 .6 -1" diffuse=".40 .40 .41" directional="true" castshadow="true" />
+    <light pos=".9 .8 1.1" dir="-.6 -.55 -1" diffuse=".40 .40 .41" directional="true" castshadow="false" />
+    <geom name="foundation" type="box" material="porcelain" pos="0 0 .009" size=".186 .156 .009" rgba="0 0 0 0" />
+    <geom name="spine" type="capsule" material="graphite" fromto="0 0 .028 0 0 .138" size=".014" rgba="0 0 0 0" />
+    <geom name="roll_pier" type="capsule" material="graphite" fromto="0 0.137 0.025 0 0.137 0.067" size=".018" rgba="0 0 0 0" />
+    <geom name="pitch_pier" type="capsule" material="graphite" fromto="0.137 0 0.025 0.137 0 0.067" size=".018" rgba="0 0 0 0" />
+    <body name="gimbal" pos="0 0 0.171">
+      <joint name="tray_pitch" axis="0 1 0" range="-.22 .22" damping=".009" />
+      <geom name="gimbal_pin" type="cylinder" material="steel" fromto="0 -.016 -.012 0 .016 -.012" size=".007" mass=".014" contype="0" conaffinity="0" rgba="0 0 0 0" />
+      <body name="tray">
+        <joint name="tray_roll" axis="1 0 0" range="-.22 .22" damping=".009" />
+        <geom name="tray_top" type="box" material="graphite" pos="0 0 -0.004" size="0.15 0.12 0.004" mass="0.18" friction="0.4 0.001 2e-05" condim="6" rgba="0 0 0 0" />
+        <site name="tray_frame" size=".001" rgba="0 0 0 0" />
+        <geom name="roll_upper_eye" type="box" material="steel" pos="0 0.101 -0.01" size=".007 .007 .004" mass=".004" rgba="0 0 0 0" />
+        <site name="roll_tray" pos="0 0.101 -0.015" size=".0048" rgba="0 0 0 0" />
+        <geom name="pitch_upper_eye" type="box" material="steel" pos="0.101 0 -0.01" size=".007 .007 .004" mass=".004" rgba="0 0 0 0" />
+        <site name="pitch_tray" pos="0.101 0 -0.015" size=".0048" rgba="0 0 0 0" />
+        <geom name="work_surface" type="mesh" mesh="work_surface" material="twin_surface" mass="0" contype="0" conaffinity="0" group="2" />
+        <geom name="tray_rim" type="mesh" mesh="tray_rim" material="twin_machined" mass="0" contype="0" conaffinity="0" group="2" />
+        <geom name="roll_upper_clevis" type="mesh" mesh="roll_upper_clevis" material="twin_graphite" mass="0" contype="0" conaffinity="0" group="2" />
+        <geom name="roll_upper_pin" type="mesh" mesh="roll_upper_pin" material="twin_titanium" mass="0" contype="0" conaffinity="0" group="2" />
+        <geom name="pitch_upper_clevis" type="mesh" mesh="pitch_upper_clevis" material="twin_graphite" mass="0" contype="0" conaffinity="0" group="2" />
+        <geom name="pitch_upper_pin" type="mesh" mesh="pitch_upper_pin" material="twin_titanium" mass="0" contype="0" conaffinity="0" group="2" />
+      </body>
+      <geom name="pitch_yoke" type="mesh" mesh="pitch_yoke" material="twin_titanium" mass="0" contype="0" conaffinity="0" group="2" />
+    </body>
+    <body name="ball" pos="0.068 -0.03 0.18315">
+      <freejoint name="ball_free" />
+      <geom name="ball_shell" type="sphere" material="ball_finish" size="0.012" mass="0.056" friction="0.4 0.001 2e-05" condim="6" rgba="0 0 0 0" />
+      <geom name="ball_skin" type="mesh" mesh="ball_skin" material="twin_ball" mass="0" contype="0" conaffinity="0" group="2" />
+    </body>
+    <geom name="roll_motor_case" type="cylinder" material="porcelain" fromto="0.014 0.07575 0.085 0.035 0.07575 0.085" size=".024" rgba="0 0 0 0" />
+    <body name="roll_rocker" pos="0 0.07575 0.085">
+      <joint name="roll_shaft" axis="1 0 0" range="-1.25663706144 1.25663706144" damping=".017" armature="3.01005e-05" />
+      <geom name="roll_boss" type="cylinder" material="champagne" fromto="-0.012 -0 -0 0.01 0 0" size=".020" mass=".019" rgba="0 0 0 0" />
+      <geom name="roll_tail" type="capsule" material="champagne" fromto="0 0 0 -0.026 -0.012 -0.017" size=".011" mass=".022" rgba="0 0 0 0" />
+      <geom name="roll_tail_tip" type="capsule" material="champagne" fromto="-0.026 -0.012 -0.017 -0.048 -0.023 -0.035" size=".007" mass=".012" rgba="0 0 0 0" />
+      <geom name="roll_lug" type="capsule" material="champagne" fromto="0 0 0 0 0.02525 0" size=".007" mass=".015" rgba="0 0 0 0" />
+      <geom name="roll_index" type="capsule" material="steel" fromto="0.01 0 0 -0.016 -0.012 -0.017" size=".0016" mass=".001" contype="0" conaffinity="0" rgba="0 0 0 0" />
+      <body name="roll_rod" pos="0 0.02525 0">
+        <joint name="roll_rod_0" axis="1 0 0" damping=".0015" />
+        <joint name="roll_rod_1" axis="0 1 0" damping=".0015" />
+        <geom name="roll_link" type="capsule" material="steel" fromto="0 0 0 0 0 0.06599999999999999" size=".0032" mass=".014" rgba="0 0 0 0" />
+        <site name="roll_rod_tip" pos="0 0 0.071" size=".0045" rgba="0 0 0 0" />
+        <geom name="roll_rod_web" type="mesh" mesh="roll_rod_web" material="twin_titanium" mass="0" contype="0" conaffinity="0" group="2" />
+      </body>
+      <site name="roll_drive" pos="0 0.02525 0" size=".0048" rgba="0 0 0 0" />
+      <geom name="roll_output_web" type="mesh" mesh="roll_output_web" material="twin_machined" mass="0" contype="0" conaffinity="0" group="2" />
+      <geom name="roll_roller" type="mesh" mesh="roll_roller" material="twin_champagne" mass="0" contype="0" conaffinity="0" group="2" />
+    </body>
+    <geom name="pitch_motor_case" type="cylinder" material="porcelain" fromto="0.07575 0.014 0.085 0.07575 0.035 0.085" size=".024" rgba="0 0 0 0" />
+    <body name="pitch_rocker" pos="0.07575 0 0.085">
+      <joint name="pitch_shaft" axis="0 1 0" range="-1.25663706144 1.25663706144" damping=".017" armature="3.01005e-05" />
+      <geom name="pitch_boss" type="cylinder" material="champagne" fromto="-0 -0.012 -0 0 0.01 0" size=".020" mass=".019" rgba="0 0 0 0" />
+      <geom name="pitch_tail" type="capsule" material="champagne" fromto="0 0 0 -0.012 -0.026 -0.017" size=".011" mass=".022" rgba="0 0 0 0" />
+      <geom name="pitch_tail_tip" type="capsule" material="champagne" fromto="-0.012 -0.026 -0.017 -0.023 -0.048 -0.035" size=".007" mass=".012" rgba="0 0 0 0" />
+      <geom name="pitch_lug" type="capsule" material="champagne" fromto="0 0 0 0.02525 0 0" size=".007" mass=".015" rgba="0 0 0 0" />
+      <geom name="pitch_index" type="capsule" material="steel" fromto="0 0.01 0 -0.012 -0.016 -0.017" size=".0016" mass=".001" contype="0" conaffinity="0" rgba="0 0 0 0" />
+      <body name="pitch_rod" pos="0.02525 0 0">
+        <joint name="pitch_rod_0" axis="1 0 0" damping=".0015" />
+        <joint name="pitch_rod_1" axis="0 1 0" damping=".0015" />
+        <geom name="pitch_link" type="capsule" material="steel" fromto="0 0 0 0 0 0.06599999999999999" size=".0032" mass=".014" rgba="0 0 0 0" />
+        <site name="pitch_rod_tip" pos="0 0 0.071" size=".0045" rgba="0 0 0 0" />
+        <geom name="pitch_rod_web" type="mesh" mesh="pitch_rod_web" material="twin_titanium" mass="0" contype="0" conaffinity="0" group="2" />
+      </body>
+      <site name="pitch_drive" pos="0.02525 0 0" size=".0048" rgba="0 0 0 0" />
+      <geom name="pitch_output_web" type="mesh" mesh="pitch_output_web" material="twin_machined" mass="0" contype="0" conaffinity="0" group="2" />
+      <geom name="pitch_roller" type="mesh" mesh="pitch_roller" material="twin_champagne" mass="0" contype="0" conaffinity="0" group="2" />
+    </body>
+    <body name="roll_screw_rotor" pos="0.055 0.146 0.076">
+      <inertial pos="0 0 0" mass=".012" diaginertia="3e-06 3e-06 4.8e-07" />
+      <joint name="roll_screw" type="hinge" axis="0 0 1" range="-36.72374463292226 36.72374463292226" frictionloss="2e-05" />
+      <geom name="roll_rotor_envelope" type="cylinder" pos="0 0 -.035" size=".014 .002" mass="0" rgba="0 0 0 0" />
+      <geom name="roll_spindle" type="mesh" mesh="roll_spindle" material="twin_machined" mass="0" contype="0" conaffinity="0" group="2" />
+      <geom name="roll_lead" type="mesh" mesh="roll_lead" material="twin_machined" mass="0" contype="0" conaffinity="0" group="2" />
+      <geom name="roll_rotor_vane" type="mesh" mesh="roll_rotor_vane" material="twin_champagne" mass="0" contype="0" conaffinity="0" group="2" />
+      <geom name="roll_rotor_cap" type="mesh" mesh="roll_rotor_cap" material="twin_titanium" mass="0" contype="0" conaffinity="0" group="2" />
+    </body>
+    <geom name="roll_fixed_guide_-1" type="capsule" fromto="0.044 0.146 0.057999999999999996 0.044 0.146 0.127" size=".00245" mass="0" rgba="0 0 0 0" />
+    <geom name="roll_fixed_guide_1" type="capsule" fromto="0.066 0.146 0.057999999999999996 0.066 0.146 0.127" size=".00245" mass="0" rgba="0 0 0 0" />
+    <body name="pitch_screw_rotor" pos="0.146 0.055 0.076">
+      <inertial pos="0 0 0" mass=".012" diaginertia="3e-06 3e-06 4.8e-07" />
+      <joint name="pitch_screw" type="hinge" axis="0 0 1" range="-36.72374463292226 36.72374463292226" frictionloss="2e-05" />
+      <geom name="pitch_rotor_envelope" type="cylinder" pos="0 0 -.035" size=".014 .002" mass="0" rgba="0 0 0 0" />
+      <geom name="pitch_spindle" type="mesh" mesh="pitch_spindle" material="twin_machined" mass="0" contype="0" conaffinity="0" group="2" />
+      <geom name="pitch_lead" type="mesh" mesh="pitch_lead" material="twin_machined" mass="0" contype="0" conaffinity="0" group="2" />
+      <geom name="pitch_rotor_vane" type="mesh" mesh="pitch_rotor_vane" material="twin_champagne" mass="0" contype="0" conaffinity="0" group="2" />
+      <geom name="pitch_rotor_cap" type="mesh" mesh="pitch_rotor_cap" material="twin_titanium" mass="0" contype="0" conaffinity="0" group="2" />
+    </body>
+    <geom name="pitch_fixed_guide_-1" type="capsule" fromto="0.146 0.044 0.057999999999999996 0.146 0.044 0.127" size=".00245" mass="0" rgba="0 0 0 0" />
+    <geom name="pitch_fixed_guide_1" type="capsule" fromto="0.146 0.066 0.057999999999999996 0.146 0.066 0.127" size=".00245" mass="0" rgba="0 0 0 0" />
+    <body name="roll_crosshead_visual" mocap="true" pos="0.055 0.146 0.085">
+      <geom name="roll_crosshead" type="mesh" mesh="roll_crosshead" material="twin_machined" mass="0" contype="0" conaffinity="0" group="2" />
+      <geom name="roll_carriage_pad_-1" type="mesh" mesh="roll_carriage_pad_-1" material="twin_graphite" mass="0" contype="0" conaffinity="0" group="2" />
+      <geom name="roll_carriage_pad_1" type="mesh" mesh="roll_carriage_pad_1" material="twin_graphite" mass="0" contype="0" conaffinity="0" group="2" />
+      <geom name="roll_yoke_-7.3" type="mesh" mesh="roll_yoke_-7.3" material="twin_titanium" mass="0" contype="0" conaffinity="0" group="2" />
+      <geom name="roll_slot_-7.3" type="mesh" mesh="roll_slot_-7.3" material="twin_champagne" mass="0" contype="0" conaffinity="0" group="2" />
+      <geom name="roll_yoke_7.3" type="mesh" mesh="roll_yoke_7.3" material="twin_titanium" mass="0" contype="0" conaffinity="0" group="2" />
+      <geom name="roll_slot_7.3" type="mesh" mesh="roll_slot_7.3" material="twin_champagne" mass="0" contype="0" conaffinity="0" group="2" />
+    </body>
+    <body name="pitch_crosshead_visual" mocap="true" pos="0.146 0.055 0.085">
+      <geom name="pitch_crosshead" type="mesh" mesh="pitch_crosshead" material="twin_machined" mass="0" contype="0" conaffinity="0" group="2" />
+      <geom name="pitch_carriage_pad_-1" type="mesh" mesh="pitch_carriage_pad_-1" material="twin_graphite" mass="0" contype="0" conaffinity="0" group="2" />
+      <geom name="pitch_carriage_pad_1" type="mesh" mesh="pitch_carriage_pad_1" material="twin_graphite" mass="0" contype="0" conaffinity="0" group="2" />
+      <geom name="pitch_yoke_-7.3" type="mesh" mesh="pitch_yoke_-7.3" material="twin_titanium" mass="0" contype="0" conaffinity="0" group="2" />
+      <geom name="pitch_slot_-7.3" type="mesh" mesh="pitch_slot_-7.3" material="twin_champagne" mass="0" contype="0" conaffinity="0" group="2" />
+      <geom name="pitch_yoke_7.3" type="mesh" mesh="pitch_yoke_7.3" material="twin_titanium" mass="0" contype="0" conaffinity="0" group="2" />
+      <geom name="pitch_slot_7.3" type="mesh" mesh="pitch_slot_7.3" material="twin_champagne" mass="0" contype="0" conaffinity="0" group="2" />
+    </body>
+    <camera name="studio" pos="0.555 0.3 0.177" xyaxes="-0.4524903485355094 0.8917693000334858 0.0 -0.12967623012432453 -0.06579867972974984 0.9893708147537832" fovy="27.0" />
+    <geom name="gimbal_bulkhead" type="mesh" mesh="gimbal_bulkhead" material="twin_graphite" mass="0" contype="0" conaffinity="0" group="2" />
+    <geom name="roll_column_-1" type="mesh" mesh="roll_column_-1" material="twin_titanium" mass="0" contype="0" conaffinity="0" group="2" />
+    <geom name="roll_rail_-1" type="mesh" mesh="roll_rail_-1" material="twin_titanium" mass="0" contype="0" conaffinity="0" group="2" />
+    <geom name="roll_column_1" type="mesh" mesh="roll_column_1" material="twin_titanium" mass="0" contype="0" conaffinity="0" group="2" />
+    <geom name="roll_rail_1" type="mesh" mesh="roll_rail_1" material="twin_titanium" mass="0" contype="0" conaffinity="0" group="2" />
+    <geom name="roll_motor_head" type="mesh" mesh="roll_motor_head" material="twin_graphite" mass="0" contype="0" conaffinity="0" group="2" />
+    <geom name="roll_bridge_head" type="mesh" mesh="roll_bridge_head" material="twin_graphite" mass="0" contype="0" conaffinity="0" group="2" />
+    <geom name="roll_bearing_head" type="mesh" mesh="roll_bearing_head" material="twin_graphite" mass="0" contype="0" conaffinity="0" group="2" />
+    <geom name="roll_gimbal_rib" type="mesh" mesh="roll_gimbal_rib" material="twin_graphite" mass="0" contype="0" conaffinity="0" group="2" />
+    <geom name="roll_bearing_seat" type="mesh" mesh="roll_bearing_seat" material="twin_machined" mass="0" contype="0" conaffinity="0" group="2" />
+    <geom name="pitch_column_-1" type="mesh" mesh="pitch_column_-1" material="twin_titanium" mass="0" contype="0" conaffinity="0" group="2" />
+    <geom name="pitch_rail_-1" type="mesh" mesh="pitch_rail_-1" material="twin_titanium" mass="0" contype="0" conaffinity="0" group="2" />
+    <geom name="pitch_column_1" type="mesh" mesh="pitch_column_1" material="twin_titanium" mass="0" contype="0" conaffinity="0" group="2" />
+    <geom name="pitch_rail_1" type="mesh" mesh="pitch_rail_1" material="twin_titanium" mass="0" contype="0" conaffinity="0" group="2" />
+    <geom name="pitch_motor_head" type="mesh" mesh="pitch_motor_head" material="twin_graphite" mass="0" contype="0" conaffinity="0" group="2" />
+    <geom name="pitch_bridge_head" type="mesh" mesh="pitch_bridge_head" material="twin_graphite" mass="0" contype="0" conaffinity="0" group="2" />
+    <geom name="pitch_bearing_head" type="mesh" mesh="pitch_bearing_head" material="twin_graphite" mass="0" contype="0" conaffinity="0" group="2" />
+    <geom name="pitch_gimbal_rib" type="mesh" mesh="pitch_gimbal_rib" material="twin_graphite" mass="0" contype="0" conaffinity="0" group="2" />
+    <geom name="pitch_bearing_seat" type="mesh" mesh="pitch_bearing_seat" material="twin_machined" mass="0" contype="0" conaffinity="0" group="2" />
+    <geom name="integrated_rail_x" type="mesh" mesh="integrated_rail_x" material="twin_graphite" mass="0" contype="0" conaffinity="0" group="2" />
+    <geom name="integrated_rail_y" type="mesh" mesh="integrated_rail_y" material="twin_graphite" mass="0" contype="0" conaffinity="0" group="2" />
+    <geom name="central_diaphragm" type="mesh" mesh="central_diaphragm" material="twin_graphite" mass="0" contype="0" conaffinity="0" group="2" />
+    <geom name="roll_motor_saddle" type="mesh" mesh="roll_motor_saddle" material="twin_graphite" mass="0" contype="0" conaffinity="0" group="2" />
+    <geom name="roll_column_register_-1" type="mesh" mesh="roll_column_register_-1" material="twin_titanium" mass="0" contype="0" conaffinity="0" group="2" />
+    <geom name="roll_column_register_1" type="mesh" mesh="roll_column_register_1" material="twin_titanium" mass="0" contype="0" conaffinity="0" group="2" />
+    <geom name="pitch_motor_saddle" type="mesh" mesh="pitch_motor_saddle" material="twin_graphite" mass="0" contype="0" conaffinity="0" group="2" />
+    <geom name="pitch_column_register_-1" type="mesh" mesh="pitch_column_register_-1" material="twin_titanium" mass="0" contype="0" conaffinity="0" group="2" />
+    <geom name="pitch_column_register_1" type="mesh" mesh="pitch_column_register_1" material="twin_titanium" mass="0" contype="0" conaffinity="0" group="2" />
+  </worldbody>
+  <equality>
+    <connect name="roll_closure" site1="roll_rod_tip" site2="roll_tray" solref=".004 1" solimp=".98 .999 .0005" />
+    <connect name="pitch_closure" site1="pitch_rod_tip" site2="pitch_tray" solref=".004 1" solimp=".98 .999 .0005" />
+    <joint name="roll_screw_crank" joint1="roll_screw" joint2="roll_shaft" polycoef="0.0 39.66260725157114 0.0 -6.610434541928523 0.0" solref="0.005 1" solimp=".98 .999 .0005" />
+    <joint name="pitch_screw_crank" joint1="pitch_screw" joint2="pitch_shaft" polycoef="0.0 39.66260725157114 0.0 -6.610434541928523 0.0" solref="0.005 1" solimp=".98 .999 .0005" />
+  </equality>
+  <actuator>
+    <position name="roll_motor" joint="roll_screw" kp="0.002161306691556975" kv="2.224874535426298e-05" ctrlrange="-36.72374463292226 36.72374463292226" forcerange="-0.017648864976527005 0.017648864976527005" />
+    <position name="pitch_motor" joint="pitch_screw" kp="0.002161306691556975" kv="2.224874535426298e-05" ctrlrange="-36.72374463292226 36.72374463292226" forcerange="-0.017648864976527005 0.017648864976527005" />
+  </actuator>
+</mujoco>

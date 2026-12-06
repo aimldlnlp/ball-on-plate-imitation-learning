@@ -1,0 +1,15 @@
+{
+  "version": "nominal-v1",
+  "split": "DEV-PILOT",
+  "controller": {"kp_s2": 4.84, "c1_kd_s": 4.4, "tilt_time_constant_s": 0.14},
+  "scorer": {
+    "position_m": 0.015,
+    "speed_m_s": 0.020,
+    "dwell_s": 0.50,
+    "drop_below_top_m": 0.015,
+    "drop_unsupported_s": 0.10
+  },
+  "cases_per_scenario": 12,
+  "min_expert_success_per_scenario": 11,
+  "deadlines_s": {"S01": 8.0, "S02": 10.0}
+}
